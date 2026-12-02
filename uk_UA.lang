@@ -407,6 +407,7 @@ option.LIGHTSHAFT_NOON_I=Множник світлових потоків опі
 option.LIGHTSHAFT_SUNSET_I=Множник світлових потоків на заході
 option.LIGHTSHAFT_NIGHT_I=Множник уночі
 option.LIGHTSHAFT_RAIN_I=Множник при дощу
+option.LIGHTSHAFT_WATER_I=Множник потоків світла під водою
 
 option.LIGHTSHAFT_SUNSET_SATURATION=Колір світла сонячних потоків
 option.LIGHTSHAFT_SUNSET_SATURATION.comment=Керує додатковою насиченістю кольору світлових потоків під час сходу та заходу Сонця. Вищі значення дадуть червоно-помаранчевий відтінок, тоді як нижчі значення зсунуть його в бік жовтого.
@@ -556,6 +557,8 @@ value.WATER_CAUSTIC_STYLE_DEFINE.-1=Як і вода
 value.WATER_CAUSTIC_STYLE_DEFINE.1=Переосмислений
 value.WATER_CAUSTIC_STYLE_DEFINE.3=Непов'язаний
 
+option.WATER_REFRACTION_DEFINE=Заломлення світла
+option.WATER_REFRACTION_DEFINE.comment=Додає ефект заломлення світла для води та порталів Незеру.
 value.WATER_REFRACTION_DEFINE.-1=§aУстан. ЯД
 value.WATER_REFRACTION_DEFINE.0=§aВИМК.
 value.WATER_REFRACTION_DEFINE.1=§cУВІМК.
@@ -702,6 +705,9 @@ option.PIXELATED_BLOCKLIGHT.comment=Робить піксельним освіт
 option.PIXELATED_AO=Піксельні краї тіней
 option.PIXELATED_AO.comment=Робить усталену навколишню оклюзію гри піксельною.
 
+option.PIXELATED_CLOUD_SHADOWS=Піксельні тіні хмар §e[*]§r
+option.PIXELATED_CLOUD_SHADOWS.comment=Робить тіні від хмар більш пікселізованими, ніж звичайні пікселізовані тіні. §e[*]§r На відміну від інших налаштувань пікселізації, цей параметр не враховує значення масштабу пікселізації. §e[*]§r Щоб ця функція працювала, у налаштуваннях хмар має бути ввімкнено тіні від хмар.
+
 option.PIXEL_SCALE=Масштаб піксельности
 option.PIXEL_SCALE.comment=Масштабування виконано за роздільною здатністю текстур.
 value.PIXEL_SCALE.-2=0.25x
@@ -743,6 +749,9 @@ value.BLOOM_STRENGTH.0.25=130% §c[-]
 value.BLOOM_STRENGTH.0.28=150% §c[-]
 value.BLOOM_STRENGTH.0.32=180% §c[-]
 value.BLOOM_STRENGTH.10.00=§cБОЖЕВІЛЬНА
+
+option.BLOOM_SMOOTHING=Згладжування світіння §e[*]§r
+option.BLOOM_SMOOTHING.comment=Згладжує зміни світіння протягом певного часу, щоб зменшити мерехтіння. §e[*]§r Може спричинити появу шлейфів, подібних до тих, що спричинені тимчасовим згладжуванням.
 
 option.IMAGE_SHARPENING=Різкість зображення
 option.IMAGE_SHARPENING.comment=Робить зображення різкішим за допомогою фільтра. §c[-]§r Занадто велика різкість може спричинити візуальні артефакти, як-от згладжування, мерехтіння, шум і незначні зміни яскравости.
@@ -1209,6 +1218,9 @@ option.COLORED_LIGHT_FOG.comment=Додає об'ємний блоковий т�
 option.COLORED_LIGHT_FOG_I=Інтенсивність світла туману
 option.COLORED_LIGHT_FOG_I.comment=Керує яскравістю «Кольорове світло туману».
 
+option.COLORED_DYNAMIC_LIGHTING=§eКольорове динамічне світло [*]§r
+option.COLORED_DYNAMIC_LIGHTING.comment=Дозволяє динамічним джерелам світла — наприклад, смолоскипам, що лежать на землі, — створювати кольорове освітлення. §e[*]§r Працює лише якщо в налаштуваннях продуктивности ввімкнено параметри розширене кольорове трасування та тіні сутностей. §c[-]§r Може вплинути на продуктивність.
+
 option.LIGHT_COLOR_MULTS=§eМножники кольору освітл.
 option.LIGHT_COLOR_MULTS.comment=Умикає налаштування кольорів освітлення, які видно на всіх поверхнях.
 
@@ -1391,6 +1403,7 @@ screen.END_ROD_SETTINGS.comment=Налаштування, які стосуют�
 screen.FOLIAGE_SETTINGS=Рослинність
 screen.FOLIAGE_SETTINGS.comment=Налаштування, які стосуються рослинности.
 screen.SSS_SETTINGS=Підповерхневе розсіювання
+screen.SSS_SETTINGS.comment=Налаштування, що стосуються підповерхневого розсіювання, тобто проходження світла крізь листя, рослини та інші напівпрозорі матеріали.
 screen.PORTAL_SETTINGS=Портал
 screen.PORTAL_SETTINGS.comment=Налаштування, які стосуються порталу.
 screen.MISC_SETTINGS=Різне
@@ -1617,8 +1630,14 @@ option.CLOUD_LIGHT_MULTIPLIER.comment=Збільшує яскравість ос
 option.CLOUD_NIGHT_LIGHT_MULTIPLIER=Множник нічного світла хмар
 option.CLOUD_NIGHT_LIGHT_MULTIPLIER.comment=Збільшує яскравість освітленої сторони хмар протягом ночі.
 
+option.CLOUD_SUNSET_LIGHT_MULTIPLIER=Множник світла хмар світанку/заходу
+option.CLOUD_SUNSET_LIGHT_MULTIPLIER.comment=Збільшує яскравість освітленої сторони хмар під час сходу та заходу Сонця.
+
 option.CLOUD_AMBIENT_MULTIPLIER=Множник навколишнього освітлення хмар
 option.CLOUD_AMBIENT_MULTIPLIER.comment=Збільшує яскравість сторони зовнішнього освітлення хмар.
+
+option.CLOUD_SUNSET_AMBIENT_MULTIPLIER=Множник навколишнього світла хмар світанку/заходу
+option.CLOUD_SUNSET_AMBIENT_MULTIPLIER.comment=Збільшує яскравість освітленої навколишнім світлом сторони хмар під час сходу та заходу Сонця.
 
 option.CLOUD_NIGHT_AMBIENT_MULTIPLIER=Множник нічного навколишнього освітлення хмар
 option.CLOUD_NIGHT_AMBIENT_MULTIPLIER.comment=Збільшує яскравість сторони навколишнього освітлення хмар протягом ночі.
@@ -2359,6 +2378,8 @@ option.MCBL_INFLUENCE.comment=Керує тим, наскільки різнок
 
 option.SSS_SNOW_ICE=Сніг і лід SSS
 option.SSS_SNOW_ICE.comment=Додає підповерхневе розсіювання на блоки снігу та льоду.
+option.SSS_HONEYCOMB=ПРНС для блока медових стільників
+option.SSS_HONEYCOMB.comment=Додає підповерхневе розсіювання до блоків стільників.
 
 option.BEDROCK_NOISE=Шум корінної породи
 option.BEDROCK_NOISE.comment=Додає шумовий ефект під корінною породою в Незері й Верхньому світі.
@@ -2616,6 +2637,12 @@ option.SSS_STRENGTH=Підповерхневе розсіювання
 value.SSS_STRENGTH.0=ВИМК.
 value.SSS_STRENGTH.1=УВІМК.
 
+option.SKYLIGHT_SSS=Підповерхневе розсіювання небесного світла
+option.SKYLIGHT_SSS.comment=Дозволяє листю, рослинам та іншим напівпрозорим матеріалам сяяти завдяки світлу, що проходить крізь них; ефект найкраще помітний, якщо дивитися на них знизу вгору. Ця функція завжди активна, коли в налаштуваннях покращеного LabPBR увімкнено підтримку підповерхневого розсіювання. §e[*]§r Працює лише, якщо ввімкнено підповерхневе розсіювання і ви перебуваєте у Верхньому світі.
+
+option.BLOCKLIGHT_SSS=Підповерхневе розсіювання світла блоків
+option.BLOCKLIGHT_SSS.comment=Дозволяє листю, рослинам та іншим напівпрозорим матеріалам сяяти під дією розташованих за ними блоків-джерел світла, причому їхнє світіння набуває легкого відтінку кольору цього світла. Працює лише, якщо в налаштуваннях покращеного LabPBR увімкнено підтримку підповерхневого розсіювання . §e[*]§r Працює лише, якщо ввімкнено підповерхневе розсіювання та кольорове світло.
+
 option.PIXEL_WATER=Процедурна піксельна вода
 option.PIXEL_WATER.comment=Згенерована процедурна піксельна текстура води.
 value.PIXEL_WATER.0=ВИМК.
@@ -2646,9 +2673,14 @@ value.SUN_MOON_IPBR.2=Місяць
 value.SUN_MOON_IPBR.3=Сонце й Місяць
 
 option.DAYLIGHT_STARS_AMOUNT=Денні зірки
+option.DAYLIGHT_STARS_AMOUNT.comment=Наскільки добре видно зірки вдень. 0% — вони приховані, 100% — вони показуються з повною яскравістю.
+suffix.DAYLIGHT_STARS_AMOUNT=%
 
 option.FROZEN_TIME=Стоп-час
 option.FROZEN_TIME.comment=Зупиняє час анімації та ефекти шейдерів, які покладаються на анімацію на основі кадрів, будуть зупинені, що дозволить створювати хороші знімки екрана для порівняння.
+
+option.USE_SYNCED_TIME=Використовувати синхронізоване світло
+option.USE_SYNCED_TIME.comment=Такі функції, як хмари, туманності та інші, будуть синхронізуватися між гравцями за допомогою ігрових тактів.
 
 option.DARKER_DEPTH_OCEANS=Темніший глибокий океан
 option.DARKER_DEPTH_OCEANS.comment=Світло зменшується з глибиною океану.
@@ -2830,13 +2862,14 @@ option.ACT_ORE_INTENSITY=Інтенсивність руд РКТ
 option.ACT_ORE_INTENSITY.comment=Змінює інтенсивність світла РКТ руд.
 value.ACT_ORE_INTENSITY.0.0=ВИМК.
 
-option.ENTITIES_ARE_LIGHT=Сутності є світлом
-
 option.WATER_CAUSTIC_STRENGTH=Сила каустики води
 option.WATER_CAUSTIC_STRENGTH.comment=Змінює силу ефекту каустики води.
 
-option.ROUGHNESS_MULTIPLIER=Маска шорсткости
-option.ROUGHNESS_MULTIPLIER.comment=Змінює де матеріали шорсткіші.
+option.REFLECTION_ROUGHNESS_MULT=Множник грубости
+option.REFLECTION_ROUGHNESS_MULT.comment=Керує ступенем грубости матеріалів. Значення понад 1.0 роблять поверхню грубою, а менше 1.0 — гладшою.
+
+option.REFLECTION_MIRRORNESS=Дзеркальність
+option.REFLECTION_MIRRORNESS.comment=Наскільки сильно матеріали відбивають світло — незалежно від множника грубости. Значення вище 1.0 роблять грубі поверхні більш дзеркальними, а значення нижче 1.0 — менш відбивними.
 
 option.ROUGHNESS_INTENSITY=Інтенсивність шорсткости
 option.ROUGHNESS_INTENSITY.comment=Змінює шорсткість матеріалів і робить їх більш-менш блискучими.
@@ -2862,10 +2895,14 @@ suffix.BETTER_LABPBR_REFRACTIONS=%
 option.BETTER_LABPBR_POROSITY=Підтримка пористости
 option.BETTER_LABPBR_POROSITY.comment=Змушує матеріали LabPBR, на які потрапляє дощ, темнішати залежно від їхньої пористости та набувати вологого, світловідбивного блиску. §e[*]§r Працює лише тоді, коли підтримка ПР LabPBR.
 
+option.BETTER_LABPBR_POM_PUDDLES=Дощові калюжі ОП
+option.BETTER_LABPBR_POM_PUDDLES.comment=Дощ заповнює заглиблення в блоках, що мають ОП. §e[*]§r Працює лише, якщо параметр підтримки ПР LabPBR, а також увімкнено оклюзію паралакса.
+
 option.BETTER_LABPBR_AO=Підтримка матеріалів НО
 option.BETTER_LABPBR_AO.comment=Затемнює пряме освітлення на основі матеріалах навколишньої оклюзії, запечених у текстурі нерівностей LabPBR. §e[*]§r Працює лише тоді, коли підтримка LabPBR.
 
 option.BETTER_LABPBR_SSS=Підповерхневе розсіювання
+option.BETTER_LABPBR_SSS.comment=Дозволяє матеріалам світитися зсередини на основі значення підповерхневого розсіювання, що міститься в текстурі відблисків стандарту LabPBR. Працює для блоків, напівпрозорих блоків, а також для сутностей (якщо ввімкнено параметр тіні сутностей) і блоків-сутностей (якщо для них встановлено повно). §e[*]§r Працює лише, якщо для підтримки ПР установлено LabPBR, а тін у реальному часі низькі або вище.
 
 option.SHADOW_SATURATION=Насиченість тіні
 option.SHADOW_SATURATION.comment=Змінює насиченість тіней і світлових потоків. §e[*]§r Цей параметр працює, лише якщо для «Тіні в реальному часі» встановлено значення «Низько» або вище.
@@ -3219,3 +3256,6 @@ option.REFLECTIVE_HORSES.comment=Кожна дитина любить блиск
 option.MODDED_FOG_SUPPORT=Підтримка туману модів
 option.MODDED_FOG_SUPPORT.comment=Додає підтримку до туманів з модів, це не повинно нічого робити, якщо немає мода, який додає власний туман.
 
+option.ENTITY_SHADOW_DISTANCE=§4§lДальнітсь тіней сутностей
+option.ENTITY_SHADOW_DISTANCE.comment=Множник відстані тіней від сутностей у Верхньому світі та Енді. §c[-]§r Значення вищі усталеного, суттєво вплинуть на продуктивність.
+value.ENTITY_SHADOW_DISTANCE.0.125=Усталено (0.125)
