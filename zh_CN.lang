@@ -1444,7 +1444,7 @@ screen.DOF_SHAPE_SETTINGS=形状设置
 screen.LENS_FLARE_SETTINGS=镜头眩光设置
 screen.LENS_FLARE_SETTINGS.comment=与镜头眩光相关的设置。.
 
-screen.FUN=趣设1.11.3
+screen.FUN=趣设
 screen.FUN.comment=来点有意思的功能吧！
 screen.WORLD_CURVATURE_SETTINGS=世界曲率
 screen.WORLD_CURVATURE_SETTINGS.comment=与世界曲率相关的设置。.

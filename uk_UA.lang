@@ -1444,7 +1444,7 @@ screen.DOF_SHAPE_SETTINGS=Налаштування форми
 screen.LENS_FLARE_SETTINGS=Налаштування відблиску об'єктива
 screen.LENS_FLARE_SETTINGS.comment=Налаштування, що стосуються відблисків об'єктива.
 
-screen.FUN=Забава1.11.3
+screen.FUN=Забава
 screen.FUN.comment=Давай розважимося :D.
 screen.WORLD_CURVATURE_SETTINGS=Кривина світу
 screen.WORLD_CURVATURE_SETTINGS.comment=Налаштування, які стосуються кривини світу.
