@@ -1396,7 +1396,6 @@ screen.POPULAR_SETTINGS=§dConfigurações Populares
 screen.POPULAR_SETTINGS.comment=Estas são algumas das configurações mais populares no Euphoria Patches. Exceto o Advanced Colored Tracing (que é necessário para muitos efeitos), todas as opções aqui são exclusivas do Euphoria Patches e não podem ser encontradas no Shaderpack Complementary Original.
 screen.POPULAR_SETTINGS_2=Página 2
 screen.POPULAR_SETTINGS_3=Página 3
-screen.EP_VERSION=Euphoria Patches §d1.11.6
 screen.EP_VERSION.comment=§bVocê pode apoiar o SpacEagle17 no Patreon ou Ko-Fi e receber novas versões beta exclusivas.
 
 screen.MODDED_SETTINGS=Configurações de Mods
@@ -2695,13 +2694,8 @@ option.ACT_ORE_INTENSITY=Intensidade de Minério ACT
 option.ACT_ORE_INTENSITY.comment=Altere a intensidade da luz ACT dos minérios.
 value.ACT_ORE_INTENSITY.0.0=DESLIGADO
 
-option.ENTITIES_ARE_LIGHT=Entidades São Luz
-
 option.WATER_CAUSTIC_STRENGTH=Força da Caústica da Água
 option.WATER_CAUSTIC_STRENGTH.comment=Altere a força do efeito caústico na água.
-
-option.ROUGHNESS_MULTIPLIER=Máscara de Rugosidade
-option.ROUGHNESS_MULTIPLIER.comment=Altere onde os materiais são rugosos.
 
 option.ROUGHNESS_INTENSITY=Intensidade da Rugosidade
 option.ROUGHNESS_INTENSITY.comment=Altere a rugosidade dos materiais e os deixe mais ou menos brilhantes.

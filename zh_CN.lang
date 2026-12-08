@@ -1457,7 +1457,6 @@ screen.POPULAR_SETTINGS=§d流行§b设置
 screen.POPULAR_SETTINGS.comment=Euphoria Patches 中最受欢迎的一些设置。. 除高级颜色追踪外（许多效果都依赖它），此栏中的选项均为 Euphoria Patches 独有，原版 Complementary 光影包中没有。.
 screen.POPULAR_SETTINGS_2=第二页
 screen.POPULAR_SETTINGS_3=第三页
-screen.EP_VERSION=Euphoria Patches §d1.11.6
 screen.EP_VERSION.comment=§b可以通过 Patreon 和 Ko-Fi 对 SpacEagle17 进行支持来获得最新开发版本的光影文件。. §r§d§l§neuphoriapatches.com/support
 
 screen.MODDED_SETTINGS=模组支持
@@ -2371,7 +2370,7 @@ option.MCBL_MAIN_DEFINE=屏幕空间彩色照明
 option.MCBL_MAIN_DEFINE.comment=启用 Euphoria Patches 专属的屏幕空间彩色照明。. 设为“开 + ACT”可与高级颜色追踪一起使用屏幕空间系统。. 与 ACT 不同，此功能同样适用于 OptiFine 和 Mac。. §e[*]§r 仅支持 1.16.5 及以上版本或 Angelica。.
 value.MCBL_MAIN_DEFINE.0=关
 value.MCBL_MAIN_DEFINE.1=开
-value.MCBL_MAIN_DEFINE.2=在 + ACT
+value.MCBL_MAIN_DEFINE.2=开 + ACT
 
 option.MCBL_INFLUENCE=彩色照明影响程度
 option.MCBL_INFLUENCE.comment=调节彩色照明颜色对默认方块光颜色的影响程度。.

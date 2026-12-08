@@ -1457,7 +1457,6 @@ screen.POPULAR_SETTINGS=§dPopulární nastavení
 screen.POPULAR_SETTINGS.comment=Toto jsou některé z nejpopulárnějších nastavení v Euphoria Patches. Kromě Pokročilého trasování barev (které je potřebné pro mnoho efektů), všechny možnosti zde jsou exkluzivní pro Euphoria Patches a nemohou být nalezeny v originálním shaderu Complementary.
 screen.POPULAR_SETTINGS_2=Strana 2
 screen.POPULAR_SETTINGS_3=Strana 3
-screen.EP_VERSION=Euphoria Patches §d1.11.6
 screen.EP_VERSION.comment=§bMůžeš podpořit SpacEagle17 na Patreonu nebo Ko-Fi a získat nové exkluzivní verze ve vývoji. §r§d§l§neuphoriapatches.com/support
 
 screen.MODDED_SETTINGS=Nastavení modů

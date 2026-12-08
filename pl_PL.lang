@@ -1368,7 +1368,6 @@ screen.POPULAR_SETTINGS=§dPopularne Ustawienia
 screen.POPULAR_SETTINGS.comment=screen.POPULAR_SETTINGS.comment=Oto niektóre z najpopularniejszych ustawień w Euphoria Patches. Poza Zaawansowanym Kolorowym Oświetleniem (niezbędnym dla wielu efektów) wszystkie opcje tutaj są dostępne wyłączne dla Euphoria Patches i nie można ich znaleźć w oryginalnym pakiecie Complementary.
 screen.POPULAR_SETTINGS_2=2 Strona
 screen.POPULAR_SETTINGS_3=3 Strona
-screen.EP_VERSION=Euphoria Patches §d1.11.6
 screen.EP_VERSION.comment=§bMożesz wspierać SpacEagle17 na Patreon lub Ko-Fi, co wiąże się z wczesnym dostępem do wersji w deweloperskich. §r§d§l§neuphoriapatches.com/support
 
 screen.MODDED_SETTINGS=Ustawienia Modów
@@ -2673,13 +2672,8 @@ option.ACT_ORE_INTENSITY=Intensywność Rud ACT
 option.ACT_ORE_INTENSITY.comment=Zmienia intensywność świecenia rud z Zaawansowanym Kolorowym Oświetleniem (ACT).
 value.ACT_ORE_INTENSITY.0.0=WYŁ.
 
-option.ENTITIES_ARE_LIGHT=Moby się Świecą
-
 option.WATER_CAUSTIC_STRENGTH=Siła Kaustyki Wody
 option.WATER_CAUSTIC_STRENGTH.comment=Zmień siłę kaustyki wody.
-
-option.ROUGHNESS_MULTIPLIER=Maska Chropowatości
-option.ROUGHNESS_MULTIPLIER.comment=Zmień chropowatość materiałów.
 
 option.ROUGHNESS_INTENSITY=Intensywność Chropowatości
 option.ROUGHNESS_INTENSITY.comment=Zmień chropowatość materiałów, aby były bardziej lub mniej błyszczące.
