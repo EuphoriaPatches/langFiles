@@ -5,7 +5,7 @@ Contribute=公式翻訳への貢献はこちらから: https://www.euphoriapatc
 option.LANG_FILE_HEADER=コミュニティによる翻訳ファイル - 翻訳が古い可能性があります。. SpacEagle17は翻訳の精度を保証できません。.
 option.TRANSLATORS=日本語訳: MUKSC
 
-shaderDescription=§cComplementary Shaders r5.10.1§r + §dEuphoria Patches 1.11.6§r\n多くの追加機能や設定を追加する、SpacEagle17によるComplementary Shadersのアドオンです。. \n開発版: §dwww.euphoriapatches.com/support§r
+shaderDescription=§cComplementary Shaders r5.10.1§r + §dEuphoria Patches 1.11.7§r\n多くの追加機能や設定を追加する、SpacEagle17によるComplementary Shadersのアドオンです。. \n開発版: §dwww.euphoriapatches.com/support§r
 
 #Profiles
 profile.POTATO=品質: §a最低

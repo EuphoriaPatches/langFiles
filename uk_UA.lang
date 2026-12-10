@@ -5,7 +5,7 @@ Contribute=Зробіть внесок до офіційного перекла�
 option.LANG_FILE_HEADER=Файли перекладу від спільноти — переклад може бути застарілим. SpacEagle17 не може гарантувати його точність.
 option.TRANSLATORS=Перекладачі: Starman
 
-shaderDescription=§cComplementary Shaders r5.10.1§r + §dEuphoria Patches 1.11.6§r\nДоповнення до Complementary від SpacEagle17, що розширює функціонал завдяки численним унікальним функціям і налаштуванням.\nВерсії для розробників: §dwww.euphoriapatches.com/support§r
+shaderDescription=§cComplementary Shaders r5.10.1§r + §dEuphoria Patches 1.11.7§r\nДоповнення до Complementary від SpacEagle17, що розширює функціонал завдяки численним унікальним функціям і налаштуванням.\nВерсії для розробників: §dwww.euphoriapatches.com/support§r
 
 #Profiles
 profile.POTATO=Продуктив.: §aКартопля
