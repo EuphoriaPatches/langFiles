@@ -2368,10 +2368,9 @@ value.NETHER_NOISE.0=OFF
 value.NETHER_NOISE.1=ON
 
 option.MCBL_MAIN_DEFINE=Screenspace Colored Lighting
-option.MCBL_MAIN_DEFINE.comment=Enables Euphoria Patches exclusive screenspace colored lighting. Set to to On + ACT to use the screen-space system alongside Advanced Colored Tracing. This also works on OptiFine and Mac unlike ACT. §e[*]§rOnly works on 1.16.5 and above or on Angelica.
+option.MCBL_MAIN_DEFINE.comment=Enables Euphoria Patches exclusive screenspace colored lighting. With Advanced Colored Tracing enabled it is used beyond the range of ACT, otherwise it works on its own. This also works on OptiFine and Mac unlike ACT. §e[*]§rOnly works on 1.16.5 and above or on Angelica.
 value.MCBL_MAIN_DEFINE.0=OFF
 value.MCBL_MAIN_DEFINE.1=On
-value.MCBL_MAIN_DEFINE.2=On + ACT
 
 option.MCBL_INFLUENCE=Multi-Colored Blocklight Influence
 option.MCBL_INFLUENCE.comment=Controls how much the multi-colored blocklight affects the default blocklight color.
@@ -2861,6 +2860,10 @@ option.CLEAR_WATER_SPOTS.comment=Adds clear spots to the water to add some varie
 option.ACT_ORE_INTENSITY=ACT Ore Intensity
 option.ACT_ORE_INTENSITY.comment=Change the ACT light intensity of ores.
 value.ACT_ORE_INTENSITY.0.0=OFF
+
+option.ACT_TINT_STRENGTH=ACT Tint Strength
+option.ACT_TINT_STRENGTH.comment=How strongly stained glass and other translucent blocks tint ACT colored light.
+value.ACT_TINT_STRENGTH.0.0=OFF
 
 option.WATER_CAUSTIC_STRENGTH=Water Caustic Strength
 option.WATER_CAUSTIC_STRENGTH.comment=Change the strength of the caustic effect in water.
