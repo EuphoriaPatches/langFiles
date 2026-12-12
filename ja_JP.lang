@@ -2367,10 +2367,8 @@ value.NETHER_NOISE.0=OFF
 value.NETHER_NOISE.1=ON
 
 option.MCBL_MAIN_DEFINE=スクリーンスペース色付き照明
-option.MCBL_MAIN_DEFINE.comment=Euphoria Patches専用のスクリーンスペース色付き照明を有効にします。. 「ON + ACT」に設定することで「高度な色トレーシング」と同時にスクリーンスペースのシステムを使用することができます。. これはACTとは違い、OptiFineとMac上でも動作します。. §e[*]§r 1.16.5以降、またはAngelica上でのみ動作します。.
 value.MCBL_MAIN_DEFINE.0=OFF
 value.MCBL_MAIN_DEFINE.1=ON
-value.MCBL_MAIN_DEFINE.2=ON + ACT
 
 option.MCBL_INFLUENCE=多色対応色付きブロック光源の影響
 option.MCBL_INFLUENCE.comment=多色対応色付きブロック光源が、デフォルトのブロック光源の色にどれだけ影響を与えるかを制御します。.
@@ -2860,6 +2858,8 @@ option.CLEAR_WATER_SPOTS.comment=水にクリアなスポットを追加し、�
 option.ACT_ORE_INTENSITY=ACT鉱石の強度
 option.ACT_ORE_INTENSITY.comment=鉱石におけるACTの光の強度を変更します。.
 value.ACT_ORE_INTENSITY.0.0=OFF
+
+value.ACT_TINT_STRENGTH.0.0=OFF
 
 option.WATER_CAUSTIC_STRENGTH=水のコースティクスの強度
 option.WATER_CAUSTIC_STRENGTH.comment=水のコースティクス効果の強度を変更します。.

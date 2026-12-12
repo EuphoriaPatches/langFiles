@@ -2367,10 +2367,8 @@ value.NETHER_NOISE.0=УВІМК.
 value.NETHER_NOISE.1=ВИМК.
 
 option.MCBL_MAIN_DEFINE=Кольорове світло простору екрана
-option.MCBL_MAIN_DEFINE.comment=Активує ексклюзивне для Euphoria Patches кольорове освітлення у просторі екрана.«УВІМК. + РТК», щоб використовувати цю систему разом з розширеним трасуванням кольорів. На відміну від РТК, ця функція також працює з OptiFine та на macOS. §e[*]§r Лише 1.16.5+, а також у середовищі Angelica.
 value.MCBL_MAIN_DEFINE.0=ВИМК.
 value.MCBL_MAIN_DEFINE.1=УВІМК.
-value.MCBL_MAIN_DEFINE.2=УВІМК. + РТК
 
 option.MCBL_INFLUENCE=Вплив багатокол. джерел світла
 option.MCBL_INFLUENCE.comment=Керує тим, наскільки різнокольорове світло впливає на колір блока усталено.
@@ -2860,6 +2858,8 @@ option.CLEAR_WATER_SPOTS.comment=Додає прозорі плями в вод�
 option.ACT_ORE_INTENSITY=Інтенсивність руд РКТ
 option.ACT_ORE_INTENSITY.comment=Змінює інтенсивність світла РКТ руд.
 value.ACT_ORE_INTENSITY.0.0=ВИМК.
+
+value.ACT_TINT_STRENGTH.0.0=ВИМК.
 
 option.WATER_CAUSTIC_STRENGTH=Сила каустики води
 option.WATER_CAUSTIC_STRENGTH.comment=Змінює силу ефекту каустики води.

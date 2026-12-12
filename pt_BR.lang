@@ -2694,6 +2694,8 @@ option.ACT_ORE_INTENSITY=Intensidade de Minério ACT
 option.ACT_ORE_INTENSITY.comment=Altere a intensidade da luz ACT dos minérios.
 value.ACT_ORE_INTENSITY.0.0=DESLIGADO
 
+value.ACT_TINT_STRENGTH.0.0=Desligado
+
 option.WATER_CAUSTIC_STRENGTH=Força da Caústica da Água
 option.WATER_CAUSTIC_STRENGTH.comment=Altere a força do efeito caústico na água.
 

@@ -2729,6 +2729,8 @@ option.ACT_ORE_INTENSITY=礦石高級顔色追蹤強度
 option.ACT_ORE_INTENSITY.comment=調節礦石的高級顔色追蹤強度。.
 value.ACT_ORE_INTENSITY.0.0=關
 
+value.ACT_TINT_STRENGTH.0.0=關
+
 option.WATER_CAUSTIC_STRENGTH=水體焦散強度
 option.WATER_CAUSTIC_STRENGTH.comment=調節水體焦散效果的強度。.
 

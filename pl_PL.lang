@@ -2672,6 +2672,8 @@ option.ACT_ORE_INTENSITY=Intensywność Rud ACT
 option.ACT_ORE_INTENSITY.comment=Zmienia intensywność świecenia rud z Zaawansowanym Kolorowym Oświetleniem (ACT).
 value.ACT_ORE_INTENSITY.0.0=WYŁ.
 
+value.ACT_TINT_STRENGTH.0.0=WYŁ.
+
 option.WATER_CAUSTIC_STRENGTH=Siła Kaustyki Wody
 option.WATER_CAUSTIC_STRENGTH.comment=Zmień siłę kaustyki wody.
 

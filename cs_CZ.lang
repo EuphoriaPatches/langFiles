@@ -2367,10 +2367,8 @@ value.NETHER_NOISE.0=VYP
 value.NETHER_NOISE.1=ZAP
 
 option.MCBL_MAIN_DEFINE=Barevné osvětlení v prostoru obrazovky
-option.MCBL_MAIN_DEFINE.comment=Zapíná barevné osvětlení v prostoru obrazovky exkluzivní pro Euphoria Patches. Nastav na Zap + ACT pro použití systému v prostoru obrazovky spolu s Pokročilým trasováním barev. Toto nastavení také funguje na OptiFinu a Macu na rozdíl od ACT. §e[*]§rFunguje pouze na Minecraft verzi 1.16.5 a vyšší nebo na Angelica.
 value.MCBL_MAIN_DEFINE.0=VYP
 value.MCBL_MAIN_DEFINE.1=Zap
-value.MCBL_MAIN_DEFINE.2=Zap + ACT
 
 option.MCBL_INFLUENCE=Vliv vícebarevného světla bloků
 option.MCBL_INFLUENCE.comment=Určuje, jak moc bude vícebarevné světlo bloků ovlivňovat výchozí barvu světla bloků.
@@ -2860,6 +2858,8 @@ option.CLEAR_WATER_SPOTS.comment=Přidává čirá místa k vodě pro přidání
 option.ACT_ORE_INTENSITY=Intenzita ACT rud
 option.ACT_ORE_INTENSITY.comment=Změň intenzitu světla rud Pokročilého trasování barev.
 value.ACT_ORE_INTENSITY.0.0=VYP
+
+value.ACT_TINT_STRENGTH.0.0=VYP
 
 option.WATER_CAUSTIC_STRENGTH=Síla kaustik vody
 option.WATER_CAUSTIC_STRENGTH.comment=Změň sílu efektu kaustik ve vodě.
