@@ -1457,6 +1457,7 @@ screen.POPULAR_SETTINGS=§d人気の設定
 screen.POPULAR_SETTINGS.comment=これらはEuphoria Patchesの最も人気な設定の一部です。. 多数のエフェクトに必要となる「高度な色トレーシング」を除き、ここにあるすべての設定はEuphoria Patches限定で、オリジナルのComplementaryシェーダーには存在しません。.
 screen.POPULAR_SETTINGS_2=ページ 2
 screen.POPULAR_SETTINGS_3=ページ 3
+screen.EP_VERSION=Euphoria Patches §d1.11.7
 screen.EP_VERSION.comment=§bSpacEagle17をPatreonやKo-Fiでサポートし、新しい開発バージョンを入手できます。. §r§d§l§neuphoriapatches.com/support
 
 screen.MODDED_SETTINGS=Modサポート設定
@@ -2367,6 +2368,7 @@ value.NETHER_NOISE.0=OFF
 value.NETHER_NOISE.1=ON
 
 option.MCBL_MAIN_DEFINE=スクリーンスペース色付き照明
+option.MCBL_MAIN_DEFINE.comment=Euphoria Patches専用のスクリーンスペース色付き照明を有効にします。. 「高度な色トレーシング (ACT)」が有効な場合はACTの範囲外で使用され、それ以外の場合は単独で動作します。. これはACTとは違い、OptiFineとMac上でも動作します。. §e[*]§r 1.16.5以降、またはAngelica上でのみ動作します。.
 value.MCBL_MAIN_DEFINE.0=OFF
 value.MCBL_MAIN_DEFINE.1=ON
 
@@ -2859,6 +2861,8 @@ option.ACT_ORE_INTENSITY=ACT鉱石の強度
 option.ACT_ORE_INTENSITY.comment=鉱石におけるACTの光の強度を変更します。.
 value.ACT_ORE_INTENSITY.0.0=OFF
 
+option.ACT_TINT_STRENGTH=ACTの透過色強度
+option.ACT_TINT_STRENGTH.comment=色付きガラスやその他の半透明ブロックが、ACTの色付きの光をどの程度強く着色するかです。.
 value.ACT_TINT_STRENGTH.0.0=OFF
 
 option.WATER_CAUSTIC_STRENGTH=水のコースティクスの強度

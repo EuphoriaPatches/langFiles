@@ -2368,6 +2368,7 @@ value.NETHER_NOISE.0=Нет
 value.NETHER_NOISE.1=Да
 
 option.MCBL_MAIN_DEFINE=Экранное цветное освещение
+option.MCBL_MAIN_DEFINE.comment=Включает собственное цветное освещение экранного пространства из Euphoria Patches. При включённой функции «Продвинутой цветовой трассировки» оно используется за пределами дальности ПЦТ, в противном случае работает автономно. В отличие от ПЦТ, работает на OptiFine и Mac. §e[*]§Работает только на версиях 1.16.5 и выше или на Angelica.
 value.MCBL_MAIN_DEFINE.0=Нет
 value.MCBL_MAIN_DEFINE.1=Да
 
@@ -2860,6 +2861,8 @@ option.ACT_ORE_INTENSITY=Яркость руд ПЦТ
 option.ACT_ORE_INTENSITY.comment=Настраивает силу свечения руд при «Продвинутой цветовой трассировке».
 value.ACT_ORE_INTENSITY.0.0=Нет
 
+option.ACT_TINT_STRENGTH=Сила окрашивания ПЦТ
+option.ACT_TINT_STRENGTH.comment=Насколько сильно цветное стекло и другие полупрозрачные блоки окрашивают цветной свет ПЦТ.
 value.ACT_TINT_STRENGTH.0.0=Нет
 
 option.WATER_CAUSTIC_STRENGTH=Интенсивность каустики воды
