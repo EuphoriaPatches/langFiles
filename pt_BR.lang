@@ -545,7 +545,7 @@ value.WATER_CAUSTIC_STYLE_DEFINE.-1=Igual à Água
 value.WATER_CAUSTIC_STYLE_DEFINE.1=Reimaginado
 value.WATER_CAUSTIC_STYLE_DEFINE.3=Sem Limites
 
-value.WATER_REFRACTION_DEFINE.0=DESLIGADO
+value.WATER_REFRACTION_DEFINE.0=§aDESLIGADO
 
 option.WATER_REFRACTION_INTENSITY=Intensidade da Refração da Água §e[*]§r
 option.WATER_REFRACTION_INTENSITY.comment=Ajuda a ajustar a intensidade da refração da água e distorção subaquática. §e[*]§r Esta configuração só funciona totalmente quando a Qualidade dos Detalhes está em "Alta", caso contrário, afeta apenas a distorção sutil subaquática.
@@ -800,7 +800,7 @@ option.MOTION_BLURRING_STRENGTH.comment=Ajuda a ajustar a intensidade do desfoqu
 
 option.WORLD_BLUR=§eDesfoque do Mundo
 option.WORLD_BLUR.comment=Ativa o desfoque do mundo. Desfoque de Distância: O desfoque é aplicado como neblina, dependendo da distância da câmera. Profundidade de Campo: O desfoque depende do ponto de foco da câmera. §c[-]§r Este efeito pode impactar bastante o desempenho.
-value.WORLD_BLUR.-1=DESLIGADO
+value.WORLD_BLUR.-1=§aDESLIGADO
 value.WORLD_BLUR.1=§cDesfoque de Distância
 value.WORLD_BLUR.2=§cProfundidade de Campo
 
@@ -1064,13 +1064,13 @@ option.WAVING_LILY_PAD.comment=Faz as vitórias-régias e os ovos de sapo se mov
 option.WAVING_WATER_VERTEX=Altura da Água Ondulante
 option.WAVING_WATER_VERTEX.comment=Adiciona movimento à posição da água para simular vento. §e[*]§r Não está relacionado à "Força da Onda da Água".
 
-value.WATER_NOISE_COLORING.0=DESLIGADO
+value.WATER_NOISE_COLORING.0=§aDESLIGADO
 
 option.WAVING_RAIN=Textura de Chuva/Neve Ondulante
 option.WAVING_RAIN.comment=Adiciona movimento às texturas de chuva e neve para deixá-las mais dinâmicas.
 
-option.SPECIAL_PORTAL_EFFECT=Efeitos Especiais de Portal
-option.SPECIAL_PORTAL_EFFECT.comment=Adiciona animações e emissão especiais aos portais do Nether, End e Portais de Entrada.
+option.SPECIAL_PORTAL_EFFECT=Efeitos Especiais do Portal
+option.SPECIAL_PORTAL_EFFECT.comment=Adiciona animações e emissão especiais aos portais do Nether, The End, e End Gateways.
 value.SPECIAL_PORTAL_EFFECT.0=Desligado
 
 option.REFLECTION_RES=§e Resolução dos Reflexos§r
@@ -2694,6 +2694,7 @@ option.ACT_ORE_INTENSITY=Intensidade de Minério ACT
 option.ACT_ORE_INTENSITY.comment=Altere a intensidade da luz ACT dos minérios.
 value.ACT_ORE_INTENSITY.0.0=DESLIGADO
 
+option.ACT_TINT_STRENGTH.comment=Como o vidro tingido e outros blocos Translúcidos possuem luz colorida ACT.
 value.ACT_TINT_STRENGTH.0.0=Desligado
 
 option.WATER_CAUSTIC_STRENGTH=Força da Caústica da Água
@@ -2951,16 +2952,27 @@ value.MCWIND_NETHER_FOG.1=LIGADO
 option.PIXELATED_SHADOWS_MODE=Modo de Sombras Pixeladas
 option.PIXELATED_SHADOWS_MODE.comment=Altera a forma como as sombras pixeladas são renderizadas. Automático é o padrão e funciona melhor na maioria dos casos; as resoluções manuais devem ser usadas apenas quando os resource packs utilizados têm resoluções de textura diferentes. §e[*]§r As sombras pixeladas precisam estar ativadas para esta opção funcionar.
 value.PIXELATED_SHADOWS_MODE.0=Automático
+value.PIXELATED_SHADOWS_MODE.8=Manual 8x
+value.PIXELATED_SHADOWS_MODE.16=Manual 16x
+value.PIXELATED_SHADOWS_MODE.32=Manual 32x
+value.PIXELATED_SHADOWS_MODE.64=Manual 64x
+value.PIXELATED_SHADOWS_MODE.128=Manual 128x
 
 option.PANINI_PROJECTION=Projeção Panini
 option.PANINI_PROJECTION.comment=Ativa a Projeção Panini, sendo um tipo de projeção que reduz a distorção nas bordas da tela, especialmente ao usar um campo de visão (FOV) alto. §e[-]§r Pode fazer com que a imagem pareça esticada no centro ou fique mais borrada geralmente
 value.PANINI_PROJECTION.0=DESLIGADO
 
+option.BLACK_HOLE=Buraco Negro
+option.BLACK_HOLE.comment=Adiciona um buraco negro ao céu do The End. Esse Controle deslizante ajusta o brilho do buraco negro. E a posição do buraco negro e ajustada em "Configuração de Posição do Buraco negro".
 value.BLACK_HOLE.0=DESLIGADO
 
+option.BLACK_HOLE_SHAPE=Formato do Buraco Negro
+option.BLACK_HOLE_SHAPE.comment=Muda o formato do horizonte de eventos do buraco negro.
 value.BLACK_HOLE_SHAPE.0=Círculo
 value.BLACK_HOLE_SHAPE.1=Quadrado
 
+option.BLACK_HOLE_PIXELATION=Pixelização do Buraco Negro
+option.BLACK_HOLE_PIXELATION.comment=Faz o buraco negro ficar pixelizado, quantidade muda tamanho do pixel
 value.BLACK_HOLE_PIXELATION.0=Desligado
 
 option.BLACK_HOLE_SIZE=Tamanho do Buraco negro
@@ -3006,3 +3018,12 @@ option.BLACK_HOLE_STREAK=Rastro horizontal
 option.BLACK_HOLE_STREAK.comment=Adiciona uma faixa horizontal do disco de acreção ao redor do buraco negro.
 value.BLACK_HOLE_STREAK.0=Desligado
 
+option.REFLECTIVE_HORSES=Cavalo Discoteca
+option.REFLECTIVE_HORSES.comment=Toda criança ama um cavalo brilhante! Um cavalo que não brilha, é um cavalo Tristonho.
+
+option.MODDED_FOG_SUPPORT=Suporte à Nevoeiro modificado
+option.MODDED_FOG_SUPPORT.comment=Adiciona suporte para nevoeiros modificados, não altera nada se não houver modificação.
+
+option.ENTITY_SHADOW_DISTANCE=§4§Distância da Sombra de Entidade
+option.ENTITY_SHADOW_DISTANCE.comment=Multiplicador para a distância da sombra da entidade no mundo inteiro e no The End. §c[-]§r Tem um impacto de desempenho um tanto alto (FPS) quando forem usados valores maiores que os padrão.
+value.ENTITY_SHADOW_DISTANCE.0.125=Padrão(0,125)
