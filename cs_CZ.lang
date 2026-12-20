@@ -67,6 +67,7 @@ option.info9.comment=- Nejlepší způsob, jak podpořit Complementary je sdíle
 
 option.info10=Poděkování
 value.info10.0=
+option.info10.comment=- EminGT: Hlavní vývojář Complementary. - Capt Tatsu: Vývojář BSL Shaders, jeho velkorysost je to, co v první řadě učinilo Complementary možným. - Zvláštní poděkování: IMS212, sp614x, Chocapic13, Robobo1221, SixthSurge, null511, fayer3, catlikecoding, Builderb0y, Jessie, SpacEagle17, isuewo, flytrap, gri573, FoZy-STYLE, plazmal, aceralex, Eclipse
 
 option.info11=Co je Euphoria Patches
 value.info11.0=
@@ -1456,6 +1457,7 @@ screen.POPULAR_SETTINGS=§dPopulární nastavení
 screen.POPULAR_SETTINGS.comment=Toto jsou některé z nejpopulárnějších nastavení v Euphoria Patches. Kromě Pokročilého trasování barev (které je potřebné pro mnoho efektů), všechny možnosti zde jsou exkluzivní pro Euphoria Patches a nemohou být nalezeny v originálním shaderu Complementary.
 screen.POPULAR_SETTINGS_2=Strana 2
 screen.POPULAR_SETTINGS_3=Strana 3
+screen.EP_VERSION=Euphoria Patches §d1.12.0
 screen.EP_VERSION.comment=§bMůžeš podpořit SpacEagle17 na Patreonu nebo Ko-Fi a získat nové exkluzivní verze ve vývoji. §r§d§l§neuphoriapatches.com/support
 
 screen.MODDED_SETTINGS=Nastavení modů
@@ -2366,6 +2368,7 @@ value.NETHER_NOISE.0=VYP
 value.NETHER_NOISE.1=ZAP
 
 option.MCBL_MAIN_DEFINE=Barevné osvětlení v prostoru obrazovky
+option.MCBL_MAIN_DEFINE.comment=Zapíná barevné světlo v prostoru obrazovky exkluzivní pro Euphoria Patches. Když je zapnuto Pokročilé trasování barev, funguje pouze mimo rozsah ACT, jinak funguje samostatně. Narozdíl od ACT funguje také na OptiFinu a Macu. §e[*]§rPouze funguje na 1.16.5 a výš nebo na Angelica.
 value.MCBL_MAIN_DEFINE.0=VYP
 value.MCBL_MAIN_DEFINE.1=Zap
 
@@ -2858,6 +2861,8 @@ option.ACT_ORE_INTENSITY=Intenzita ACT rud
 option.ACT_ORE_INTENSITY.comment=Změň intenzitu světla rud Pokročilého trasování barev.
 value.ACT_ORE_INTENSITY.0.0=VYP
 
+option.ACT_TINT_STRENGTH=Síla zbarvení ACT
+option.ACT_TINT_STRENGTH.comment=Jak silně je barevné světlo ACT zbarvené barevným sklem a jinými průsvitnými bloky.
 value.ACT_TINT_STRENGTH.0.0=VYP
 
 option.WATER_CAUSTIC_STRENGTH=Síla kaustik vody
