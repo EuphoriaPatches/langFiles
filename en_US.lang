@@ -3155,6 +3155,101 @@ option.DH_BLENDING.comment=Smoothly blends the transition between Distant Horizo
 option.MCWIND_USER=Enable WindLink
 option.MCWIND_USER.comment=Master toggle for WindLink mod support. Enables the shader to react to the wind direction and strength provided by the WindLink mod. §e[*]§r This option only works if WindLink is installed https://modrinth.com/project/windlink. §e[*]§r Disabling this falls back to the shaderpack's own built-in waving effects.
 
+screen.MCWIND_TUNING=WindLink Tuning
+screen.MCWIND_TUNING.comment=Fine control over how the WindLink wind moves things.
+screen.MCWIND_NETHER_TUNING=WindLink Nether Tuning
+screen.MCWIND_NETHER_TUNING.comment=Tunes foliage, vines and fire in the Nether on their own, apart from the Overworld sliders.
+
+option.MCWIND_GRASS_AMP=Grass Sway
+option.MCWIND_GRASS_AMP.comment=How far grass bends in the wind.
+
+option.MCWIND_GRASS_IDLE=Grass Idle Motion
+option.MCWIND_GRASS_IDLE.comment=How much grass moves in still air.
+
+option.MCWIND_GRASS_TALL=Tall Grass Bend
+option.MCWIND_GRASS_TALL.comment=Extra bend on tall grass.
+
+option.MCWIND_GRASS_REBOUND=Grass Spring Back
+option.MCWIND_GRASS_REBOUND.comment=How far a blade swings back past rest as a gust leaves.
+
+option.MCWIND_FIELD_WAVE=Field Waves
+option.MCWIND_FIELD_WAVE.comment=Strength of the waves that roll across a field of grass.
+
+option.MCWIND_WAKE=Wake Strength
+option.MCWIND_WAKE.comment=How hard grass is pushed by the player, mobs and blasts.
+
+option.MCWIND_CANOPY_WAKE=Canopy Wake Strength
+option.MCWIND_CANOPY_WAKE.comment=How hard leaves are pushed by a wake passing under them.
+
+option.MCWIND_LEAF_AMP=Leaf Sway
+option.MCWIND_LEAF_AMP.comment=How far leaves sway in the wind.
+
+option.MCWIND_LEAF_GUST=Leaf Gust Response
+option.MCWIND_LEAF_GUST.comment=How hard leaves answer a gust.
+
+option.MCWIND_LEAF_IDLE=Leaf Idle Motion
+option.MCWIND_LEAF_IDLE.comment=How much leaves move in still air.
+
+option.MCWIND_TREE_LAG=Tree Timing Spread
+option.MCWIND_TREE_LAG.comment=How many seconds one tree can trail another.
+
+option.MCWIND_TREE_GIVE=Tree Lean Spread
+option.MCWIND_TREE_GIVE.comment=How much trees differ in how far they lean.
+
+option.MCWIND_FROND_BEND=Frond Bend
+option.MCWIND_FROND_BEND.comment=How far fronds bend.
+
+option.MCWIND_STALK_BEND=Stalk Bend
+option.MCWIND_STALK_BEND.comment=How far sugar cane and bamboo bend.
+
+option.MCWIND_VINE_STIFF=Vine Stiffness
+option.MCWIND_VINE_STIFF.comment=Higher values make vines move less.
+
+option.MCWIND_VINE_SWING=Vine Swing
+option.MCWIND_VINE_SWING.comment=How far vines swing.
+
+option.MCWIND_PENDANT_SWAY=Lantern Swing
+option.MCWIND_PENDANT_SWAY.comment=How far lanterns and chains swing.
+
+option.MCWIND_PENDANT_STIFF=Lantern Stiffness
+option.MCWIND_PENDANT_STIFF.comment=Higher values make lanterns and chains move less.
+
+option.MCWIND_FIRE_LEAN=Fire Lean
+option.MCWIND_FIRE_LEAN.comment=How far fire leans with the wind.
+
+option.MCWIND_FIRE_FLICKER=Fire Flicker
+option.MCWIND_FIRE_FLICKER.comment=How much fire flickers.
+
+option.MCWIND_RAIN_LEAN=Rain Lean
+option.MCWIND_RAIN_LEAN.comment=How far rain leans with the wind.
+
+option.MCWIND_CAVE_CALM=Cave Calm
+option.MCWIND_CAVE_CALM.comment=How calm the wind is in caves. 1 stills foliage underground.
+
+option.MCWIND_NETHER_ROOT_AMP=Nether Root Sway
+option.MCWIND_NETHER_ROOT_AMP.comment=How far roots and sprouts bend in the Nether.
+
+option.MCWIND_NETHER_ROOT_IDLE=Nether Root Idle Motion
+option.MCWIND_NETHER_ROOT_IDLE.comment=How much roots and sprouts move in still Nether air.
+
+option.MCWIND_NETHER_WAKE=Nether Wake Strength
+option.MCWIND_NETHER_WAKE.comment=How hard roots and sprouts are pushed by the player, mobs and blasts in the Nether.
+
+option.MCWIND_NETHER_VINE_SWAY=Nether Vine Sway
+option.MCWIND_NETHER_VINE_SWAY.comment=How far weeping and twisting vines sway.
+
+option.MCWIND_NETHER_VINE_STIFF=Nether Vine Stiffness
+option.MCWIND_NETHER_VINE_STIFF.comment=Higher values make weeping and twisting vines move less.
+
+option.MCWIND_NETHER_VINE_SWING=Nether Vine Swing
+option.MCWIND_NETHER_VINE_SWING.comment=How far weeping and twisting vines swing.
+
+option.MCWIND_NETHER_FIRE_LEAN=Nether Fire Lean
+option.MCWIND_NETHER_FIRE_LEAN.comment=How far fire leans with the Nether air.
+
+option.MCWIND_NETHER_FIRE_FLICKER=Nether Fire Flicker
+option.MCWIND_NETHER_FIRE_FLICKER.comment=How much fire flickers in the Nether.
+
 option.MCWIND_FOLIAGE=WindLink Grass
 option.MCWIND_FOLIAGE.comment=Makes grass and other foliage sway according to the wind direction and strength provided by the WindLink mod. §e[*]§r This option only works if WindLink is installed.
 
