@@ -3339,7 +3339,7 @@ option.BLACK_HOLE_LATITUDE=Latitude
 option.BLACK_HOLE_LATITUDE.comment=Fixed Position mode: sets the black hole's position above or below the horizon, in degrees
 
 option.BLACK_HOLE_LOOPS_PER_DAY=Loops Per Day
-option.BLACK_HOLE_LOOPS_PER_DAY.comment=Slowly Wandering mode: how many full loops around the sky the black hole completes per real-world day. Changes the Speed basically.
+option.BLACK_HOLE_LOOPS_PER_DAY.comment=Slowly Wandering mode: how fast the black hole moves, in full loops around the sky per real-world day.
 
 option.BLACK_HOLE_LATITUDE_BIAS=Latitude Bias
 option.BLACK_HOLE_LATITUDE_BIAS.comment=Changes the bias of the black hole's latitude, making it more likely to appear higher or lower in the sky over time. By default a positive bias to make it appear more often above the horizon.
