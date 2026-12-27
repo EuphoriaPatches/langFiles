@@ -3155,6 +3155,44 @@ option.DH_BLENDING.comment=Плавно змішує перехід між ча�
 option.MCWIND_USER=Увімкнути WindLink
 option.MCWIND_USER.comment=Головний перемикач підтримки мода WindLink. Дозволяє шейдеру реагувати на напрямок і силу вітру, що визначаються модом WindLink. §e[*]§r Працює лише за умови встановлення WindLink: https://modrinth.com/project/windlink. §e[*]§r Якщо вимкнено, шейдер використовуватиме власні вбудовані ефекти коливання.
 
+screen.MCWIND_TUNING=Налаштування WindLink
+screen.MCWIND_TUNING.comment=Ладне керування тим, як вітер WindLink рухає штучки.
+screen.MCWIND_NETHER_TUNING=Налаштування Незеру WindLink
+screen.MCWIND_NETHER_TUNING.comment=Налаштовує листя, лози та вогонь у Незері окремо від повзунків для Верхнього світу.
+
+option.MCWIND_GRASS_AMP=Коливання трави
+option.MCWIND_GRASS_AMP.comment=Як сильно трава гнеться від вітру.
+
+option.MCWIND_GRASS_IDLE=Звичний рух трави
+option.MCWIND_GRASS_IDLE.comment=Як сильно трава гнеться без вітру.
+
+option.MCWIND_GRASS_TALL=Згинання високої трави
+option.MCWIND_GRASS_TALL.comment=Додаткове згинання високої трави.
+
+option.MCWIND_GRASS_REBOUND=Розгинання трави
+option.MCWIND_GRASS_REBOUND.comment=Наскільки трава відхиляється назад за положення спокою після того, як порив вітру припиняється.
+
+option.MCWIND_FIELD_WAVE=Хвилі поля
+option.MCWIND_FIELD_WAVE.comment=Сила хвиль, що котяться трав’яним полем.
+
+option.MCWIND_WAKE=Сила коливання
+option.MCWIND_WAKE.comment=Як сильно трава коливається від гравців, мобів та вибухів.
+
+option.MCWIND_CANOPY_WAKE=Сила коливання під навісом
+option.MCWIND_CANOPY_WAKE.comment=З якою силою хвиля, що проходить під листям, штовхає його.
+
+option.MCWIND_LEAF_AMP=Коливання листя
+option.MCWIND_LEAF_AMP.comment=Як сильно листя коливається від вітру.
+
+option.MCWIND_LEAF_GUST=Реакція листка на порив вітру
+option.MCWIND_LEAF_GUST.comment=Як сильно листя відповідає на порив вітру.
+
+option.MCWIND_LEAF_IDLE=Звичний рух листя
+option.MCWIND_LEAF_IDLE.comment=Як сильно листя гнеться без вітру.
+
+option.MCWIND_NETHER_ROOT_IDLE=Звичний рух незерького коріння
+option.MCWIND_NETHER_ROOT_IDLE.comment=Як сильно незерське коріння гнеться без вітру.
+
 option.MCWIND_FOLIAGE=Трава WindLink
 option.MCWIND_FOLIAGE.comment=Змушує траву та іншу рослинність коливатися відповідно до напрямку й сили вітру, що визначаються модом WindLink. §e[*]§r Працює лише за умови встановленого WindLink.
 
