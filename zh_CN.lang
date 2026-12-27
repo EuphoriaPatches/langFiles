@@ -3236,7 +3236,6 @@ option.BLACK_HOLE_LATITUDE=纬度
 option.BLACK_HOLE_LATITUDE.comment=固定位置模式: 设定黑洞相对于玩家的纬度 (以度数计, 世界顶点为90度, 与地平线同纬度为0度)。.
 
 option.BLACK_HOLE_LOOPS_PER_DAY=每天循环
-option.BLACK_HOLE_LOOPS_PER_DAY.comment=缓慢移动模式：黑洞在现实世界的一天内绕天空运行的完整圈数。. 这基本上会改变速度。.
 
 option.BLACK_HOLE_LATITUDE_BIAS=纬度偏差
 option.BLACK_HOLE_LATITUDE_BIAS.comment=改变黑洞纬度的偏差，使其随时间推移更有可能出现在天空中更高或更低的位置。. 默认情况下为正偏差，使其更常出现在地平线以上。.

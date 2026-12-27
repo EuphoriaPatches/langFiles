@@ -3006,7 +3006,6 @@ option.BLACK_HOLE_LATITUDE=Latitude
 option.BLACK_HOLE_LATITUDE.comment=Modo de Posição Fixa: define a posição preta do buraco acima ou abaixo do horizonte, em graus
 
 option.BLACK_HOLE_LOOPS_PER_DAY=Ciclos por dia
-option.BLACK_HOLE_LOOPS_PER_DAY.comment=Modo Movimento Lento e Aleatório: quantos laços cheios ao redor do céu o buraco negro completa por dia real. Muda a velocidade Basicamente.
 
 option.BLACK_HOLE_LATITUDE_BIAS=Desvio de latitude
 option.BLACK_HOLE_LATITUDE_BIAS.comment=Altera a posição de latitude do buraco negro, influenciando se ele aparece mais alto ou mais baixo no céu com o passar do tempo. Por padrão, o valor é positivo, fazendo com que ele apareça mais vezes acima do horizonte.

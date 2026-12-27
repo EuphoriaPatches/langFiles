@@ -3241,7 +3241,6 @@ option.BLACK_HOLE_LATITUDE=緯度
 option.BLACK_HOLE_LATITUDE.comment=固定モード: 地平線に対するブラックホールの上下の位置 (高度) を角度で指定します。.
 
 option.BLACK_HOLE_LOOPS_PER_DAY=一日のループ数
-option.BLACK_HOLE_LOOPS_PER_DAY.comment=ゆっくり移動モード: 現実世界での一日につき、ブラックホールが空を何周するかです。. つまりはスピードを変更するようなものです。.
 
 option.BLACK_HOLE_LATITUDE_BIAS=緯度のバイアス
 option.BLACK_HOLE_LATITUDE_BIAS.comment=ブラックホールの緯度方向の偏りを変更し、時間が経過とともに空高く、または低くに現れやすくします。. デフォルトでは、地平線の上側に出やすくするために正のバイアスがかかっています。.

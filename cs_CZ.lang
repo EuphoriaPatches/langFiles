@@ -3241,7 +3241,6 @@ option.BLACK_HOLE_LATITUDE=Zeměpisná šířka
 option.BLACK_HOLE_LATITUDE.comment=Režim Pevná poloha: nastaví polohu černé díry nad nebo pod horizontem, ve stupních
 
 option.BLACK_HOLE_LOOPS_PER_DAY=Smyčky za den
-option.BLACK_HOLE_LOOPS_PER_DAY.comment=Režim Pomalu se pohybující: kolik celých smyček kolem oblohy dokončí černá díra za reálný den. Vlastně mění rychlost.
 
 option.BLACK_HOLE_LATITUDE_BIAS=Náklon zeměpisné šířky
 option.BLACK_HOLE_LATITUDE_BIAS.comment=Mění náklon zeměpisné šířky černé díry, což způsobí, že se s časem bude pravděpodobněji objevovat výše nebo níže na obloze. Ve výchozím nastavení má kladný náklon, aby se častěji objevovala nad horizontem.
