@@ -1485,7 +1485,7 @@ option.SMOOTH_WORLD_ANIMATIONS=Smooth World Animations
 option.SMOOTH_WORLD_ANIMATIONS.comment=Enables smooth animations for clouds, stars and everything when you skip time via commands.
 
 option.AURORA_COLOR_PRESET=Aurora Color Preset
-option.AURORA_COLOR_PRESET.comment=Choose between default look/custom colored auroras, varying colored auroras, where the aurora color changes each Minecraft day/month or color presets. Or The smooth daily one which changes color smoothly throughout the night.
+option.AURORA_COLOR_PRESET.comment=Choose the aurora's colors: your own custom colors, a fixed preset, or colors that vary daily, monthly, or smoothly throughout the night.
 value.AURORA_COLOR_PRESET.-1=§o§lVarying - Smooth Daily
 value.AURORA_COLOR_PRESET.0=Custom
 value.AURORA_COLOR_PRESET.1=§o§lVarying - Daily
@@ -2353,7 +2353,7 @@ option.INTENSE_DEEP_DARK=Intense Deep Dark
 option.INTENSE_DEEP_DARK.comment=Makes the deep dark intenser. §e[*]§r Player needs to have the darkness effect applied.
 
 option.END_AMBIENT_INFLUENCE=Ambient Color Influence
-option.END_AMBIENT_INFLUENCE.comment=The ambient color is at 0.00 default and user defined at 1.00.
+option.END_AMBIENT_INFLUENCE.comment=At 0.00 the default ambient color is used, at 1.00 your custom color.
 option.END_AMBIENT_R_NEW=Ambient Color - Red
 option.END_AMBIENT_G_NEW=Ambient Color - Green
 option.END_AMBIENT_B_NEW=Ambient Color - Blue
@@ -3026,7 +3026,7 @@ option.COLORED_LIGHT_FOG_CAVE_I.comment=Change the intensity of the colored ligh
 value.COLORED_LIGHT_FOG_CAVE_I.0=Default
 
 option.BLOOD_MOON=Blood Moon
-option.BLOOD_MOON.comment=Enables Blood Moons which happen every X Minecraft nights the user has set in this option. Blood Moons don't happen on the first night if set to anything above Every Night. Blood Moons don't happen on new moons if set to anything above Every Night.
+option.BLOOD_MOON.comment=Makes a Blood Moon appear every set number of Minecraft nights. Unless set to Every Night, they never happen on the first night or during a new moon.
 value.BLOOD_MOON.0=OFF
 value.BLOOD_MOON.1=Every Night
 suffix.BLOOD_MOON=\ Minecraft Nights
