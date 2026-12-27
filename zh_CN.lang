@@ -1483,7 +1483,6 @@ option.SMOOTH_WORLD_ANIMATIONS=平滑世界动画
 option.SMOOTH_WORLD_ANIMATIONS.comment=当你通过指令设置时间时, 可以为云、星星和任意动画启用平滑效果。.
 
 option.AURORA_COLOR_PRESET=极光颜色预设
-option.AURORA_COLOR_PRESET.comment=选择默认的或定制的北极光颜色预设, 随机 (Varying) 选项意味着会在每 日/月 出现极光的夜晚, 北极光的颜色会在预设颜色中切换。. 或者选择整晚随机且平滑渐变每日颜色预设。.
 value.AURORA_COLOR_PRESET.-1=平滑随机 §o§lVarying
 value.AURORA_COLOR_PRESET.0=自定义
 value.AURORA_COLOR_PRESET.1=每日随机 §o§lVarying
@@ -2351,7 +2350,6 @@ option.INTENSE_DEEP_DARK=幽郁深暗
 option.INTENSE_DEEP_DARK.comment=改进的深暗效果。. §e[*]§r 需要玩家身上存在黑暗效果。.
 
 option.END_AMBIENT_INFLUENCE=环境色影响程度
-option.END_AMBIENT_INFLUENCE.comment=当数值越接近 0.00 时星束的颜色越接近环境色, 当数值越接近 1.00 时星束的颜色越接近玩家自定义的颜色。.
 option.END_AMBIENT_R_NEW=环境色 - 红色
 option.END_AMBIENT_G_NEW=环境色 - 绿色
 option.END_AMBIENT_B_NEW=环境色 - 蓝色
@@ -3021,7 +3019,6 @@ option.COLORED_LIGHT_FOG_CAVE_I.comment=改变彩色光雾在洞穴中的强度�
 value.COLORED_LIGHT_FOG_CAVE_I.0=默认
 
 option.BLOOD_MOON=血月
-option.BLOOD_MOON.comment=启用血月, 由玩家设定每次血月出现的间隔天数。. 若设置高于 “每天” 的间隔时间, 血月不会在第一天夜晚或月相为新月的夜晚出现。.
 value.BLOOD_MOON.0=关
 value.BLOOD_MOON.1=每天
 suffix.BLOOD_MOON=天1次

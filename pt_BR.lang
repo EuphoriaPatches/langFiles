@@ -1415,7 +1415,6 @@ option.DAYLIGHT_CYCLE_FROZEN=Ciclo de Luz do Dia Congelado
 option.DAYLIGHT_CYCLE_FROZEN.comment=Desativa o recurso que faz nuvens, auroras, cáusticas e outros efeitos animarem automaticamente quando a gamerule doDaylightCycle ou advance_time está desativada. Com esta opção ativada, as animações desses efeitos ficarão congeladas.
 
 option.AURORA_COLOR_PRESET=Predefinição de Cor da Aurora
-option.AURORA_COLOR_PRESET.comment=Escolha entre o visual padrão ou auroras personalizadas, auroras com cores variadas que mudam a cada dia ou mês do Minecraft, presets de cores ou o modo suave diário, onde a cor muda gradualmente durante a noite.
 value.AURORA_COLOR_PRESET.-1=§o§lVariável - Suave Diário
 value.AURORA_COLOR_PRESET.0=Personalizado
 value.AURORA_COLOR_PRESET.1=§o§lVariável - Diário
@@ -2234,7 +2233,6 @@ option.INTENSE_DEEP_DARK=Deep Dark Intenso
 option.INTENSE_DEEP_DARK.comment=Deixa o deep dark mais intenso. §e[*]§r O jogador precisa estar com o efeito de escuridão aplicado.
 
 option.END_AMBIENT_INFLUENCE=Influência da Cor Ambiente
-option.END_AMBIENT_INFLUENCE.comment=A cor ambiente é 0.00 padrão e definida pelo usuário em 1.00.
 option.END_AMBIENT_R_NEW=Cor Ambiente - Vermelho
 option.END_AMBIENT_G_NEW=Cor Ambiente - Verde
 option.END_AMBIENT_B_NEW=Cor Ambiente - Azul
@@ -2825,7 +2823,6 @@ value.COLORED_LIGHT_FOG_RAIN_I.0=Padrão
 value.COLORED_LIGHT_FOG_CAVE_I.0=PADRÃO
 
 option.BLOOD_MOON=Lua de Sangue
-option.BLOOD_MOON.comment=Ativa Luas de Sangue que ocorrem conforme a quantidade de dias do Minecraft definida pelo usuário nesta opção.
 value.BLOOD_MOON.0=DESLIGADO
 value.BLOOD_MOON.1=Todas as noite
 suffix.BLOOD_MOON=\ Noites do Minecraft

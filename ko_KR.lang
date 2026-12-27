@@ -1266,7 +1266,6 @@ screen.PHOTONICS_SETTINGS_RESTIR.comment=ReSTIR 빛 모드 설정.
 screen.MODDED_SKYBOX_SETTINGS.comment=하늘 관련 모드에 대한 설정입니다.
 
 option.AURORA_COLOR_PRESET=오로라 색상 프리셋
-option.AURORA_COLOR_PRESET.comment=기본 룩/커스텀 색상 오로라, 다양한 색상의 오로라(마인크래프트 하루/월마다 색상이 변경됨), 또는 컬러 프리셋 중에서 선택합니다. 또한 밤 시간 동안 색상이 부드럽게 변하는 "Smooth Daily" 옵션도 있습니다.
 
 option.RGB_AURORA=RGB 오로라
 
@@ -1810,7 +1809,6 @@ option.INTENSE_DEEP_DARK=딥다크 강화
 option.INTENSE_DEEP_DARK.comment=딥 다크(Deep Dark)를 더욱 강렬하게 만듭니다. §e[*]§r 플레이어에게 어둠(Darkness) 효과가 적용되어 있어야 합니다.
 
 option.END_AMBIENT_INFLUENCE=주변광 색상 영향
-option.END_AMBIENT_INFLUENCE.comment=주변광 색상은 0.00에서 기본값이 적용되고, 1.00에서는 사용자 지정 색상이 적용됩니다.
 
 option.ATLAS_ROTATION=지도 회전
 
@@ -2338,7 +2336,6 @@ value.COLORED_LIGHT_FOG_RAIN_I.0=기본
 value.COLORED_LIGHT_FOG_CAVE_I.0=Default (기본)
 
 option.BLOOD_MOON=Blood Moon (혈월)
-option.BLOOD_MOON.comment=사용자가 이 옵션에서 설정한 마인크래프트 일수마다 발생하는 혈월을 활성화합니다.
 value.BLOOD_MOON.0=끄기
 value.BLOOD_MOON.1=매일 밤
 suffix.BLOOD_MOON=\ 마인크래프트 밤

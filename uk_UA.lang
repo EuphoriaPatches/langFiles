@@ -1485,7 +1485,6 @@ option.SMOOTH_WORLD_ANIMATIONS=Плавні анімації світу
 option.SMOOTH_WORLD_ANIMATIONS.comment=Умикає плавні анімації для хмар, зірок та всього коли ви пропускаєте час за допомогою команд.
 
 option.AURORA_COLOR_PRESET=Пресет кольору поляр. сяйва
-option.AURORA_COLOR_PRESET.comment=Вибирайте між типовим виглядом/спеціальними кольоровими полярними сяйвами, різно кольоровими полярними сяйвами, де колір полярного сяйва змінюється кожного дня/місяця Minecraft, або попередні налаштування кольорів. Або гладкий щоденний, який плавно змінює колір протягом ночі.
 value.AURORA_COLOR_PRESET.-1=§o§lРізне — плавно щодня
 value.AURORA_COLOR_PRESET.0=Корист.
 value.AURORA_COLOR_PRESET.1=§o§lЗмінна — денний
@@ -2353,7 +2352,6 @@ option.INTENSE_DEEP_DARK=Інтенсивність темних глибин
 option.INTENSE_DEEP_DARK.comment=Робить темні глибини інтенсивнішими. §e[*]§r Гравець повинен мати ефект темряви.
 
 option.END_AMBIENT_INFLUENCE=Вплив кольору середовища
-option.END_AMBIENT_INFLUENCE.comment=Усталений колір навколишнього середовища 0,00, а користувач указав 1,00.
 option.END_AMBIENT_R_NEW=Червоний середовища
 option.END_AMBIENT_G_NEW=Зелений середовища
 option.END_AMBIENT_B_NEW=Синій середовища
@@ -3026,7 +3024,6 @@ option.COLORED_LIGHT_FOG_CAVE_I.comment=Змінює інтенсивність 
 value.COLORED_LIGHT_FOG_CAVE_I.0=Усталене
 
 option.BLOOD_MOON=Кривавий Місяць
-option.BLOOD_MOON.comment=Умикає Криваві Місяці, які відбуваються кожні X ночей Minecraft, які користувач встановив у цьому параметрі. Криваві Місяці не відбуваються в першу ніч, якщо встановлено будь-що вище щоночі. Криваві Місяці не відбуваються в першу ніч, якщо встановлено будь-яке вище щоночі. Кривавий Місяць не відбувається в молодики, якщо встановлено будь-яке вище щоночі.
 value.BLOOD_MOON.0=ВИМК.
 value.BLOOD_MOON.1=Щоночі
 suffix.BLOOD_MOON=\ ігрових ночей

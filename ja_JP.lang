@@ -1485,7 +1485,6 @@ option.SMOOTH_WORLD_ANIMATIONS=滑らかなワールドアニメーション
 option.SMOOTH_WORLD_ANIMATIONS.comment=コマンドで時間をスキップした時の雲や星などのアニメーションを滑らかにします。.
 
 option.AURORA_COLOR_PRESET=オーロラ 色プリセット
-option.AURORA_COLOR_PRESET.comment=デフォルトの見た目/カスタム色のオーロラ、日ごとや月ごとに色が変わるオーロラ、または色のプリセットを選択します。. また、一晩を通して色が滑らかに変化し続ける「スムーズ日ごと」設定も利用可能です。.
 value.AURORA_COLOR_PRESET.-1=§o§l変化 - スムーズ日ごと
 value.AURORA_COLOR_PRESET.0=カスタム
 value.AURORA_COLOR_PRESET.1=§o§l変化 - 日ごと
@@ -2353,7 +2352,6 @@ option.INTENSE_DEEP_DARK=ディープダークの強化
 option.INTENSE_DEEP_DARK.comment=ディープダークをさらに激しくします。. §e[*]§r プレイヤーに暗闇の効果が適用されている必要があります。.
 
 option.END_AMBIENT_INFLUENCE=環境色の影響
-option.END_AMBIENT_INFLUENCE.comment=デフォルトの0.00では環境色に、1.00ではユーザー定義の色になります。.
 option.END_AMBIENT_R_NEW=環境色 - 赤
 option.END_AMBIENT_G_NEW=環境色 - 緑
 option.END_AMBIENT_B_NEW=環境色 - 青
@@ -3026,7 +3024,6 @@ option.COLORED_LIGHT_FOG_CAVE_I.comment=洞窟での色付きの光の霧の強�
 value.COLORED_LIGHT_FOG_CAVE_I.0=デフォルト
 
 option.BLOOD_MOON=ブラッドムーン
-option.BLOOD_MOON.comment=ここで設定したゲーム内日数ごとに発生する、ブラッドムーンを有効にします。. 「毎夜」以上に設定されている場合、ブラッドムーンは最初の夜には発生しません。. 「毎夜」以上に設定されている場合、ブラッドムーンは新月の夜には発生しません。.
 value.BLOOD_MOON.0=OFF
 value.BLOOD_MOON.1=毎夜
 suffix.BLOOD_MOON=\ Minecraft夜

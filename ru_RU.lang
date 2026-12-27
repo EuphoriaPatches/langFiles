@@ -1485,7 +1485,6 @@ option.SMOOTH_WORLD_ANIMATIONS=Плавная анимация мира
 option.SMOOTH_WORLD_ANIMATIONS.comment=Включает плавную анимацию облаков, звёзд и всего остального при пропуске времени с помощью команд.
 
 option.AURORA_COLOR_PRESET=Предустановка цвета сияния
-option.AURORA_COLOR_PRESET.comment=Выбор цветовой схемы северного сияния.
 value.AURORA_COLOR_PRESET.-1=§o§lПлавно меняется ежедневно
 value.AURORA_COLOR_PRESET.0=Пользовательский
 value.AURORA_COLOR_PRESET.1=§o§lМеняется ежедневно
@@ -2353,7 +2352,6 @@ option.INTENSE_DEEP_DARK=Интенсивные тёмные глубины
 option.INTENSE_DEEP_DARK.comment=Усиливает эффект тьмы в тёмных глубинах. §e[*]§r Работает при наличии эффекта тьмы у игрока.
 
 option.END_AMBIENT_INFLUENCE=Влияние цвета окружения
-option.END_AMBIENT_INFLUENCE.comment=0.00 — значение по умолчанию, 1.00 — пользовательская настройка.
 option.END_AMBIENT_R_NEW=Красный цвет окружения
 option.END_AMBIENT_G_NEW=Зелёный цвет окружения
 option.END_AMBIENT_B_NEW=Синий цвет окружения
@@ -3026,7 +3024,6 @@ option.COLORED_LIGHT_FOG_CAVE_I.comment=Изменяет интенсивнос�
 value.COLORED_LIGHT_FOG_CAVE_I.0=По умолчанию
 
 option.BLOOD_MOON=Кровавая луна
-option.BLOOD_MOON.comment=Включает появление кровавой луны с периодичностью, указанной в этом параметре (в ночах Minecraft). Если установлено значение выше «Каждую ночь», первая ночь не будет кровавой, и кровавые луны не происходят в новолуние.
 value.BLOOD_MOON.0=Нет
 value.BLOOD_MOON.1=Каждую ночь
 suffix.BLOOD_MOON=\ ночей Minecraft

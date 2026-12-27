@@ -1414,7 +1414,6 @@ option.DAYLIGHT_CYCLE_FROZEN=定格晝夜循環
 option.DAYLIGHT_CYCLE_FROZEN.comment=當遊戲規則 doDaylightCycle/advance_time 被禁用時, 禁用雲朵, 極光, 焦散光及其他相關動畫。. 當此設定被啓用時, 相關動畫會被定格。.
 
 option.AURORA_COLOR_PRESET=極光顔色預設
-option.AURORA_COLOR_PRESET.comment=選擇默認的或定製的北極光顔色預設, 隨機 (Varying) 選項意味着會在每 日/月 出現極光的夜晚, 北極光的顔色會在預設顔色中切換。. 或者選擇整晚隨機且平滑漸變每日顔色預設。.
 value.AURORA_COLOR_PRESET.-1=平滑隨機 §o§lVarying
 value.AURORA_COLOR_PRESET.0=自定義
 value.AURORA_COLOR_PRESET.1=每日隨機 §o§lVarying
@@ -2243,7 +2242,6 @@ option.INTENSE_DEEP_DARK=幽鬱深暗
 option.INTENSE_DEEP_DARK.comment=改進的深暗效果。. §e[*]§r 需要玩家身上存在黑暗效果。.
 
 option.END_AMBIENT_INFLUENCE=環境色影響程度
-option.END_AMBIENT_INFLUENCE.comment=當數值越接近 0.00 時星束的顔色越接近環境色, 當數值越接近 1.00 時星束的顔色越接近玩家自定義的顔色。.
 option.END_AMBIENT_R_NEW=環境色 - 紅色
 option.END_AMBIENT_G_NEW=環境色 - 綠色
 option.END_AMBIENT_B_NEW=環境色 - 藍色
@@ -2863,7 +2861,6 @@ option.COLORED_LIGHT_FOG_CAVE_I.comment=改變彩色光霧在洞穴中的強度�
 value.COLORED_LIGHT_FOG_CAVE_I.0=Default=預設
 
 option.BLOOD_MOON=血月
-option.BLOOD_MOON.comment=啓用血月, 由玩家設定每次血月出現的間隔天數。. 若設定高於 “每天” 的間隔時間, 血月不會在第一天夜晚或月相為新月的夜晚出現。.
 value.BLOOD_MOON.0=關
 value.BLOOD_MOON.1=每天
 suffix.BLOOD_MOON=天1次

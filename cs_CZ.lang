@@ -1485,7 +1485,6 @@ option.SMOOTH_WORLD_ANIMATIONS=Hladké animace světa
 option.SMOOTH_WORLD_ANIMATIONS.comment=Zapíná hladké animace pro mraky, hvězdy a všechno ostatní při přeskočení času pomocí příkazů.
 
 option.AURORA_COLOR_PRESET=Předvolba barev záře
-option.AURORA_COLOR_PRESET.comment=Vyber si mezi výchozím vzhledem/vlastími barvami polární záře, zářemi s měnícími se barvami, kde se barva záře mění každý Minecraftový den/měsíc nebo předvolbami barev. Nebo také hladkou denní, která hladce mění barvu během noci.
 value.AURORA_COLOR_PRESET.-1=§o§lMěnící se - Hladká denní
 value.AURORA_COLOR_PRESET.0=Vlastní
 value.AURORA_COLOR_PRESET.1=§o§lMěnící se - Denně
@@ -2353,7 +2352,6 @@ option.INTENSE_DEEP_DARK=Intenzivní Temná hlubina
 option.INTENSE_DEEP_DARK.comment=Biom Temná hlubina bude více intenzivní. §e[*]§r Hráč musí mít aplikovaný efekt Temnota.
 
 option.END_AMBIENT_INFLUENCE=Vliv barev prostředí
-option.END_AMBIENT_INFLUENCE.comment=Barva okolí je při hodnotě 0.00 výchozí a při hodnotě 1.00 uživatelem definovaná.
 option.END_AMBIENT_R_NEW=Barva prostředí - Červená
 option.END_AMBIENT_G_NEW=Barva prostředí - Zelená
 option.END_AMBIENT_B_NEW=Barva prostředí - Modrá
@@ -3026,7 +3024,6 @@ option.COLORED_LIGHT_FOG_CAVE_I.comment=Mění intenzitu mlhy barevného světla
 value.COLORED_LIGHT_FOG_CAVE_I.0=Výchozí
 
 option.BLOOD_MOON=Krvavý Měsíc
-option.BLOOD_MOON.comment=Zapíná Krvavé Měsíce, které se dějí každých X Minecraftových nocí nastavených v této možnosti. Krvavé Měsíce se nedějí první noc, pokud je nastavení nastaveno na cokoliv nad Každou noc. Krvavé Měsíce se nedějí při novu, pokud je nastavení nastaveno na cokoliv nad Každou noc.
 value.BLOOD_MOON.0=VYP
 value.BLOOD_MOON.1=Každou noc
 suffix.BLOOD_MOON=\ Minecraftové/ých noci/í

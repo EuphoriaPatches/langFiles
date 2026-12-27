@@ -1389,7 +1389,6 @@ screen.MODDED_SKYBOX_SETTINGS=Ustawienia Skyboxu
 screen.MODDED_SKYBOX_SETTINGS.comment=Ustawienia związane z modami dotyczącymi nieba.
 
 option.AURORA_COLOR_PRESET=Preset Kolorów Zorzy Polarnej
-option.AURORA_COLOR_PRESET.comment=Wybierz pomiędzy zorzami o domyślnych/niestandardowych kolorach, zorzami o różnych kolorach, których kolor zmienia się każdego Minecraftowego dnia/miesiąca lub ręcznie ustaw kolory. Lub gładki codzienny, który płynnie zmienia kolor przez całą noc.
 value.AURORA_COLOR_PRESET.-1=§o§lZmienny - Gładki Codzienny
 value.AURORA_COLOR_PRESET.0=Własny
 value.AURORA_COLOR_PRESET.1=§o§lZmienny - Codziennie
@@ -2200,7 +2199,6 @@ option.INTENSE_DEEP_DARK=Przytłaczająca Mroczna Głebia
 option.INTENSE_DEEP_DARK.comment=Sprawia, że Mroczna Głebia staje się intensywniejsza. §e[*]§r Gracz musi mieć zastosowany efekt ciemności.
 
 option.END_AMBIENT_INFLUENCE=Wpływ Kolorów Otoczenia
-option.END_AMBIENT_INFLUENCE.comment=Na poziomie 0.00 będzie dominował kolor otoczenia, a na poziomie 1.00, kolor wybrany przez użytkownika.
 option.END_AMBIENT_R_NEW=Kolor Otoczenia - Czerwień
 option.END_AMBIENT_G_NEW=Kolor Otoczenia - Zieleń
 option.END_AMBIENT_B_NEW=Kolor Otoczenia - Niebieskość
@@ -2804,7 +2802,6 @@ value.COLORED_LIGHT_FOG_RAIN_I.0=Domyślna
 value.COLORED_LIGHT_FOG_CAVE_I.0=Styl Domyślny
 
 option.BLOOD_MOON=Krwawy księżyc
-option.BLOOD_MOON.comment=Włącza krwawe księżyce, które pojawiają się przez liczbę dni ustawioną przez użytkownika.
 value.BLOOD_MOON.0=WYŁ.
 value.BLOOD_MOON.1=Każdej Nocy
 suffix.BLOOD_MOON=\ Nocy
