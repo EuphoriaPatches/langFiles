@@ -1485,6 +1485,7 @@ option.SMOOTH_WORLD_ANIMATIONS=滑らかなワールドアニメーション
 option.SMOOTH_WORLD_ANIMATIONS.comment=コマンドで時間をスキップした時の雲や星などのアニメーションを滑らかにします。.
 
 option.AURORA_COLOR_PRESET=オーロラ 色プリセット
+option.AURORA_COLOR_PRESET.comment=オーロラの色を選択します: カスタム色、固定のプリセット、または毎日/毎月/毎夜スムーズに変化する色。.
 value.AURORA_COLOR_PRESET.-1=§o§l変化 - スムーズ日ごと
 value.AURORA_COLOR_PRESET.0=カスタム
 value.AURORA_COLOR_PRESET.1=§o§l変化 - 日ごと
@@ -2352,6 +2353,7 @@ option.INTENSE_DEEP_DARK=ディープダークの強化
 option.INTENSE_DEEP_DARK.comment=ディープダークをさらに激しくします。. §e[*]§r プレイヤーに暗闇の効果が適用されている必要があります。.
 
 option.END_AMBIENT_INFLUENCE=環境色の影響
+option.END_AMBIENT_INFLUENCE.comment=0.00ではデフォルトの環境色が、1.00ではあなたのカスタム色が使用されます。.
 option.END_AMBIENT_R_NEW=環境色 - 赤
 option.END_AMBIENT_G_NEW=環境色 - 緑
 option.END_AMBIENT_B_NEW=環境色 - 青
@@ -3024,6 +3026,7 @@ option.COLORED_LIGHT_FOG_CAVE_I.comment=洞窟での色付きの光の霧の強�
 value.COLORED_LIGHT_FOG_CAVE_I.0=デフォルト
 
 option.BLOOD_MOON=ブラッドムーン
+option.BLOOD_MOON.comment=指定したMinecraft内の夜の回数ごとにブラッドムーンが発生するようにします。. 毎夜に設定されている場合を除き、最初の夜や新月の間には発生しません。.
 value.BLOOD_MOON.0=OFF
 value.BLOOD_MOON.1=毎夜
 suffix.BLOOD_MOON=\ Minecraft夜
@@ -3152,6 +3155,101 @@ option.DH_BLENDING.comment=通常チャンクとDistant Horizonsチャンクの
 option.MCWIND_USER=WindLinkの有効化
 option.MCWIND_USER.comment=WindLink Modのサポートの全体切り換え設定です。. WindLink Modによる風向と風量にシェーダーが反応するようにします。. §e[*]§r この設定はWindLinkがインストールされている場合にのみ動作します。. https://modrinth.com/project/windlink\n§e[*]§r 無効にするとシェーダー標準の揺れ効果に戻ります。.
 
+screen.MCWIND_TUNING=WindLin の詳細設定
+screen.MCWIND_TUNING.comment=WindLinkの風がどのように物体を動かすかを細かく制御します。.
+screen.MCWIND_NETHER_TUNING=WindLink ネザーの詳細設定
+screen.MCWIND_NETHER_TUNING.comment=オーバーワールドの設定とは別にネザーの植物、ツタ、炎を制御します。.
+
+option.MCWIND_GRASS_AMP=草のなびき
+option.MCWIND_GRASS_AMP.comment=風で草がどの程度遠くまで曲がるかです。.
+
+option.MCWIND_GRASS_IDLE=草の通常時の動き
+option.MCWIND_GRASS_IDLE.comment=無風の状態で草がどの程度動くかです。.
+
+option.MCWIND_GRASS_TALL=背の高い草を曲げる
+option.MCWIND_GRASS_TALL.comment=背の高い草をさらに曲げます。.
+
+option.MCWIND_GRASS_REBOUND=草の跳ね返り
+option.MCWIND_GRASS_REBOUND.comment=突風の後、草が元の位置を超えてどの程度遠くまで揺れ戻るかです。.
+
+option.MCWIND_FIELD_WAVE=草原の波
+option.MCWIND_FIELD_WAVE.comment=草原を駆け抜ける波の強さです。.
+
+option.MCWIND_WAKE=ウェイク強度
+option.MCWIND_WAKE.comment=草がプレイヤー、モブ、爆発によってどの程度強く押されるかです。.
+
+option.MCWIND_CANOPY_WAKE=樹冠ウェイク強度
+option.MCWIND_CANOPY_WAKE.comment=葉の下を通過する気流によって、葉がどれくらい強く押されるかです。.
+
+option.MCWIND_LEAF_AMP=葉のなびき
+option.MCWIND_LEAF_AMP.comment=風で葉がどの程度遠くまで揺れるかです。.
+
+option.MCWIND_LEAF_GUST=葉の突風強度
+option.MCWIND_LEAF_GUST.comment=葉がどの程度強く突風に反応するかです。.
+
+option.MCWIND_LEAF_IDLE=葉の通常時の動き
+option.MCWIND_LEAF_IDLE.comment=無風の状態で葉がどの程度動くかです。.
+
+option.MCWIND_TREE_LAG=木の間隔のズレ
+option.MCWIND_TREE_LAG.comment=ある木が他の木から何秒遅れて反応できるかです。.
+
+option.MCWIND_TREE_GIVE=木の傾きのズレ
+option.MCWIND_TREE_GIVE.comment=それぞれの木の傾き方にどの程度差があるかです。.
+
+option.MCWIND_FROND_BEND=羽葉の曲がり
+option.MCWIND_FROND_BEND.comment=羽葉がどの程度遠くまで曲がるかです。.
+
+option.MCWIND_STALK_BEND=茎の曲がり
+option.MCWIND_STALK_BEND.comment=サトウキビと竹がどの程度遠くまで曲がるかです。.
+
+option.MCWIND_VINE_STIFF=ツタの硬さ
+option.MCWIND_VINE_STIFF.comment=高い値ではツタが動きにくくなります。.
+
+option.MCWIND_VINE_SWING=ツタの揺れ
+option.MCWIND_VINE_SWING.comment=ツタがどの程度遠くまで揺れるかです。.
+
+option.MCWIND_PENDANT_SWAY=ランタンの揺れ
+option.MCWIND_PENDANT_SWAY.comment=ランタンと鎖がどの程度遠くまで揺れるかです。.
+
+option.MCWIND_PENDANT_STIFF=ランタンの硬さ
+option.MCWIND_PENDANT_STIFF.comment=高い値ではランタンと鎖が動きにくくなります。.
+
+option.MCWIND_FIRE_LEAN=炎の傾き
+option.MCWIND_FIRE_LEAN.comment=風で炎がどの程度遠くまで傾くかです。.
+
+option.MCWIND_FIRE_FLICKER=炎の明滅
+option.MCWIND_FIRE_FLICKER.comment=炎がどの程度明滅するかです。.
+
+option.MCWIND_RAIN_LEAN=雨の傾き
+option.MCWIND_RAIN_LEAN.comment=風で雨がどの程度遠くまで傾くかです。.
+
+option.MCWIND_CAVE_CALM=洞窟の穏やかさ
+option.MCWIND_CAVE_CALM.comment=洞窟内でどの程度風が穏やかになるかです。. 1では地下の植物は静止します。.
+
+option.MCWIND_NETHER_ROOT_AMP=ネザーの根のなびき
+option.MCWIND_NETHER_ROOT_AMP.comment=ネザーで根とスプラウトがどの程度遠くまで揺れるかです。.
+
+option.MCWIND_NETHER_ROOT_IDLE=ネザーの根の通常時の動き
+option.MCWIND_NETHER_ROOT_IDLE.comment=ネザーで根とスプラウトが無風のどの程度動くがです。.
+
+option.MCWIND_NETHER_WAKE=ネザーのウェイク強度
+option.MCWIND_NETHER_WAKE.comment=ネザーで根とスプラウトがプレイヤー、モブ、爆発によってどの程度強く押されるかです。.
+
+option.MCWIND_NETHER_VINE_SWAY=ネザーのツタのなびき
+option.MCWIND_NETHER_VINE_SWAY.comment=ねじれツタとしだれツタがどの程度遠くまで揺れるかです。.
+
+option.MCWIND_NETHER_VINE_STIFF=ネザーのツタの硬さ
+option.MCWIND_NETHER_VINE_STIFF.comment=高い値ではねじれツタとしだれツタが動きにくくなります。.
+
+option.MCWIND_NETHER_VINE_SWING=ネザーのツタの揺れ
+option.MCWIND_NETHER_VINE_SWING.comment=ねじれツタとしだれツタがどの程度遠くまで揺れるかです。.
+
+option.MCWIND_NETHER_FIRE_LEAN=ネザーの炎の傾き
+option.MCWIND_NETHER_FIRE_LEAN.comment=ネザーの空気で炎がどの程度遠くまで揺れるかです。.
+
+option.MCWIND_NETHER_FIRE_FLICKER=ネザーの炎の明滅
+option.MCWIND_NETHER_FIRE_FLICKER.comment=ネザーで炎がどの程度明滅するかです。.
+
 option.MCWIND_FOLIAGE=WindLinkの草
 option.MCWIND_FOLIAGE.comment=草やその他の植物がWindLink Modによる風向と風量に応じて揺れるようにします。. §e[*]§r この設定はWindLinkがインストールされている場合にのみ動作します。.
 
@@ -3241,6 +3339,7 @@ option.BLACK_HOLE_LATITUDE=緯度
 option.BLACK_HOLE_LATITUDE.comment=固定モード: 地平線に対するブラックホールの上下の位置 (高度) を角度で指定します。.
 
 option.BLACK_HOLE_LOOPS_PER_DAY=一日のループ数
+option.BLACK_HOLE_LOOPS_PER_DAY.comment=ゆっくり移動モード: 現実の1日ごとに空を何周するかで指定するブラックホールの移動速度です。.
 
 option.BLACK_HOLE_LATITUDE_BIAS=緯度のバイアス
 option.BLACK_HOLE_LATITUDE_BIAS.comment=ブラックホールの緯度方向の偏りを変更し、時間が経過とともに空高く、または低くに現れやすくします。. デフォルトでは、地平線の上側に出やすくするために正のバイアスがかかっています。.
