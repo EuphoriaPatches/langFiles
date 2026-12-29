@@ -2175,11 +2175,8 @@ value.SEASON_TRANSITION_START.9=90% da Estação
 
 option.SEASON_COLOR_DESATURATION=Desaturação de Cor
 
-option.SNOW_CONDITION=Condição da Neve
-option.SNOW_CONDITION.comment=Determina a(s) condição(ões) para a neve aparecer.
-value.SNOW_CONDITION.0=Bioma de Neve & Chovendo
-value.SNOW_CONDITION.1=Bioma de Neve
-value.SNOW_CONDITION.2=Em Todo Lugar
+value.SNOWY_BIOME_WINTER.0=Desligado
+value.SNOWY_BIOME_WINTER.2=Sempre
 
 option.SNOW_NOISE_INTENSITY=Intensidade do Ruído
 option.SNOW_NOISE_INTENSITY.comment=Altere o quão forte é o ruído da neve.

@@ -2294,11 +2294,8 @@ value.SEASON_TRANSITION_START.9=90%
 option.SEASON_COLOR_DESATURATION=Знебарвлення
 option.SEASON_COLOR_DESATURATION.comment=Зменшує насиченість кольорів навколишнього середовища в зимовий та осінній періоди, згідно з налаштуваннями пір року.
 
-option.SNOW_CONDITION=Стан снігу
-option.SNOW_CONDITION.comment=Керує умовами для сходження снігу.
-value.SNOW_CONDITION.0=Сніжний біом і дощ
-value.SNOW_CONDITION.1=Сніжний біом
-value.SNOW_CONDITION.2=Усюди
+value.SNOWY_BIOME_WINTER.0=ВИМК.
+value.SNOWY_BIOME_WINTER.2=Завжди
 
 option.SNOW_NOISE_INTENSITY=Інтенсивність шуму
 option.SNOW_NOISE_INTENSITY.comment=Змінює рівень шуму снігу.

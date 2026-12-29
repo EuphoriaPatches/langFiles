@@ -2142,11 +2142,8 @@ value.SEASON_TRANSITION_START.9=90% pory roku
 
 option.SEASON_COLOR_DESATURATION=Desaturacja Kolorów
 
-option.SNOW_CONDITION=Warunek Pojawienia się Śniegu
-option.SNOW_CONDITION.comment=Określa warunki pojawienia się śniegu.
-value.SNOW_CONDITION.0=Zimny Biom & Padający Śnieg
-value.SNOW_CONDITION.1=Zimny Biom
-value.SNOW_CONDITION.2=Wszędzie
+value.SNOWY_BIOME_WINTER.0=WYŁ.
+value.SNOWY_BIOME_WINTER.2=Zawsze
 
 option.SNOW_NOISE_INTENSITY=Intensywność Śniegu
 option.SNOW_NOISE_INTENSITY.comment=Zmień intensywność pokrywy śnieżnej.

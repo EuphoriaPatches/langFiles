@@ -2184,11 +2184,8 @@ value.SEASON_TRANSITION_START.9=當前季節過去 90%
 option.SEASON_COLOR_DESATURATION=環境色彩去飽和度
 option.SEASON_COLOR_DESATURATION.comment=當季節在 季節 設定中被設定爲秋天或冬天時, 使整體環境顔色略微不飽和。.
 
-option.SNOW_CONDITION=覆雪條件
-option.SNOW_CONDITION.comment=決定結霜/覆雪的條件。.
-value.SNOW_CONDITION.0=積雪生物羣系 & 雨天
-value.SNOW_CONDITION.1=積雪生物羣系
-value.SNOW_CONDITION.2=無條件
+value.SNOWY_BIOME_WINTER.0=關
+value.SNOWY_BIOME_WINTER.2=一直
 
 option.SNOW_NOISE_INTENSITY=噪聲強度
 option.SNOW_NOISE_INTENSITY.comment=改變霜雪紋理噪聲強度。.

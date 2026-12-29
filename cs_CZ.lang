@@ -2294,11 +2294,8 @@ value.SEASON_TRANSITION_START.9=90% období
 option.SEASON_COLOR_DESATURATION=Vyblednutí barev
 option.SEASON_COLOR_DESATURATION.comment=Barvy prostředí budou více vybledlé během zimy a podzimu z nastavení ročních období.
 
-option.SNOW_CONDITION=Podmínka sněhu
-option.SNOW_CONDITION.comment=Určuje podmínku/y, aby se objevil sníh.
-value.SNOW_CONDITION.0=Sněžný biom a déšť
-value.SNOW_CONDITION.1=Sněžný biom
-value.SNOW_CONDITION.2=Všude
+value.SNOWY_BIOME_WINTER.0=Vyp
+value.SNOWY_BIOME_WINTER.2=Vždy
 
 option.SNOW_NOISE_INTENSITY=Intenzita šumu
 option.SNOW_NOISE_INTENSITY.comment=Změň, jak silný je šum sněhu.

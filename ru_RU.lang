@@ -1485,6 +1485,7 @@ option.SMOOTH_WORLD_ANIMATIONS=Плавная анимация мира
 option.SMOOTH_WORLD_ANIMATIONS.comment=Включает плавную анимацию облаков, звёзд и всего остального при пропуске времени с помощью команд.
 
 option.AURORA_COLOR_PRESET=Предустановка цвета сияния
+option.AURORA_COLOR_PRESET.comment=Выберите цвета северного сияния: свои собственные, фиксированный набор или цвета, которые меняются ежедневно, ежемесячно или плавно в течение ночи.
 value.AURORA_COLOR_PRESET.-1=§o§lПлавно меняется ежедневно
 value.AURORA_COLOR_PRESET.0=Пользовательский
 value.AURORA_COLOR_PRESET.1=§o§lМеняется ежедневно
@@ -2294,11 +2295,8 @@ value.SEASON_TRANSITION_START.9=90% времени года
 option.SEASON_COLOR_DESATURATION=Обесцвечивание
 option.SEASON_COLOR_DESATURATION.comment=Снижает насыщенность цветов окружающей среды зимой и осенью в зависимости от времени года.
 
-option.SNOW_CONDITION=Условия снега
-option.SNOW_CONDITION.comment=Определяет условия появления снега.
-value.SNOW_CONDITION.0=Дождь в снежном биоме
-value.SNOW_CONDITION.1=Снежный биом
-value.SNOW_CONDITION.2=Везде
+value.SNOWY_BIOME_WINTER.0=Нет
+value.SNOWY_BIOME_WINTER.2=Всегда
 
 option.SNOW_NOISE_INTENSITY=Интенсивность шума
 option.SNOW_NOISE_INTENSITY.comment=Сила эффекта шума на снегу.
@@ -2352,6 +2350,7 @@ option.INTENSE_DEEP_DARK=Интенсивные тёмные глубины
 option.INTENSE_DEEP_DARK.comment=Усиливает эффект тьмы в тёмных глубинах. §e[*]§r Работает при наличии эффекта тьмы у игрока.
 
 option.END_AMBIENT_INFLUENCE=Влияние цвета окружения
+option.END_AMBIENT_INFLUENCE.comment=При значении 0.00 используется цвет фона по умолчанию, при значении 1.00 — выбранный вами цвет.
 option.END_AMBIENT_R_NEW=Красный цвет окружения
 option.END_AMBIENT_G_NEW=Зелёный цвет окружения
 option.END_AMBIENT_B_NEW=Синий цвет окружения
@@ -3024,6 +3023,7 @@ option.COLORED_LIGHT_FOG_CAVE_I.comment=Изменяет интенсивнос�
 value.COLORED_LIGHT_FOG_CAVE_I.0=По умолчанию
 
 option.BLOOD_MOON=Кровавая луна
+option.BLOOD_MOON.comment=Кровавая луна появляется через установленное количество ночей в Minecraft. Если не выбран вариант «Каждую ночь», она не появится ни в первую ночь, ни в новолуние.
 value.BLOOD_MOON.0=Нет
 value.BLOOD_MOON.1=Каждую ночь
 suffix.BLOOD_MOON=\ ночей Minecraft
@@ -3152,6 +3152,101 @@ option.DH_BLENDING.comment=Включает плавное смешивание 
 option.MCWIND_USER=Включить WindLink
 option.MCWIND_USER.comment=Главный переключатель поддержки мода WindLink. Позволяет шейдеру реагировать на направление и силу ветра, определяемые WindLink. §e[*]§r Эта опция работает только при установленном моде WindLink https://modrinth.com/project/windlink. §e[*]§r При отключении шейдер возвращается к встроенным эффектам колыхания.
 
+screen.MCWIND_TUNING=Настройка WindLink
+screen.MCWIND_TUNING.comment=Точный контроль над тем, как ветер из WindLink двигает предметы.
+screen.MCWIND_NETHER_TUNING=Настройка Незера WindLink
+screen.MCWIND_NETHER_TUNING.comment=Отдельные настройки растительности, лоз и огня в Незере, не затрагивающие обычный мир.
+
+option.MCWIND_GRASS_AMP=Колыхание травы
+option.MCWIND_GRASS_AMP.comment=Насколько сильно трава гнётся на ветру.
+
+option.MCWIND_GRASS_IDLE=Движение травы в штиль
+option.MCWIND_GRASS_IDLE.comment=Насколько сильно колышется трава в безветренную погоду.
+
+option.MCWIND_GRASS_TALL=Изгиб высокой травы
+option.MCWIND_GRASS_TALL.comment=Дополнительный изгиб высокой травы.
+
+option.MCWIND_GRASS_REBOUND=Упругость травы
+option.MCWIND_GRASS_REBOUND.comment=Насколько сильно трава отпружинивает назад, когда порыв ветра стихает.
+
+option.MCWIND_FIELD_WAVE=Волны на траве
+option.MCWIND_FIELD_WAVE.comment=Сила волн, пробегающих по травяному полю.
+
+option.MCWIND_WAKE=Сила возмущения
+option.MCWIND_WAKE.comment=Насколько сильно трава приминается от игрока, мобов и взрывов.
+
+option.MCWIND_CANOPY_WAKE=Возмущение кроны
+option.MCWIND_CANOPY_WAKE.comment=Насколько сильно листва колышется от движения под ней.
+
+option.MCWIND_LEAF_AMP=Колыхание листвы
+option.MCWIND_LEAF_AMP.comment=Насколько сильно листва качается на ветру.
+
+option.MCWIND_LEAF_GUST=Реакция листвы на порывы
+option.MCWIND_LEAF_GUST.comment=Насколько сильно листва реагирует на порывы ветра.
+
+option.MCWIND_LEAF_IDLE=Движение листвы в штиль
+option.MCWIND_LEAF_IDLE.comment=Насколько сильно шевелится листва в безветренную погоду
+
+option.MCWIND_TREE_LAG=Разброс задержки деревьев
+option.MCWIND_TREE_LAG.comment=На сколько секунд одно дерево может отставать от другого при качании.
+
+option.MCWIND_TREE_GIVE=Разброс наклона деревьев
+option.MCWIND_TREE_GIVE.comment=Насколько сильно деревья отличаются друг от друга по силе наклона.
+
+option.MCWIND_FROND_BEND=Изгиб листьев папоротника
+option.MCWIND_FROND_BEND.comment=Насколько сильно гнутся листья папоротника.
+
+option.MCWIND_STALK_BEND=Изгиб стеблей
+option.MCWIND_STALK_BEND.comment=Насколько сильно гнутся сахарный тростник и бамбук.
+
+option.MCWIND_VINE_STIFF=Жёсткость лиан
+option.MCWIND_VINE_STIFF.comment=Более высокие значения снижают подвижность лиан.
+
+option.MCWIND_VINE_SWING=Качание лиан
+option.MCWIND_VINE_SWING.comment=Насколько сильно раскачиваются лианы.
+
+option.MCWIND_PENDANT_SWAY=Качание фонарей
+option.MCWIND_PENDANT_SWAY.comment=Насколько сильно раскачиваются фонари и цепи.
+
+option.MCWIND_PENDANT_STIFF=Жёсткость фонарей
+option.MCWIND_PENDANT_STIFF.comment=Более высокие значения уменьшают подвижность фонарей и цепей
+
+option.MCWIND_FIRE_LEAN=Наклон пламени
+option.MCWIND_FIRE_LEAN.comment=Насколько сильно огонь отклоняется по ветру.
+
+option.MCWIND_FIRE_FLICKER=Мерцание пламени
+option.MCWIND_FIRE_FLICKER.comment=Насколько сильно мерцает огонь
+
+option.MCWIND_RAIN_LEAN=Наклон дождя
+option.MCWIND_RAIN_LEAN.comment=Насколько сильно капли дождя отклоняются по ветру.
+
+option.MCWIND_CAVE_CALM=Безветрие в пещерах
+option.MCWIND_CAVE_CALM.comment=Насколько стихает ветер в пещерах. Значение 1 полностью останавливает движение растительности под землёй.
+
+option.MCWIND_NETHER_ROOT_AMP=Колыхание незерских корней
+option.MCWIND_NETHER_ROOT_AMP.comment=Насколько сильно гнутся незерские ростки и корни.
+
+option.MCWIND_NETHER_ROOT_IDLE=Движение незерских корней в штиль
+option.MCWIND_NETHER_ROOT_IDLE.comment=Насколько сильно ростки и корни шевелятся в неподвижном воздухе Незера.
+
+option.MCWIND_NETHER_WAKE=Возмущение корней Незера
+option.MCWIND_NETHER_WAKE.comment=Насколько сильно корни и ростки приминаются от игрока, мобов и взрывов в Незере.
+
+option.MCWIND_NETHER_VINE_SWAY=Колыхание лоз Незера
+option.MCWIND_NETHER_VINE_SWAY.comment=Насколько сильно колышутся плакучие и вьющиеся лозы.
+
+option.MCWIND_NETHER_VINE_STIFF=Жёсткость лоз Незера
+option.MCWIND_NETHER_VINE_STIFF.comment=Более высокие значения снижают подвижность плакучих и вьющихся лоз.
+
+option.MCWIND_NETHER_VINE_SWING=Качание лоз Незера
+option.MCWIND_NETHER_VINE_SWING.comment=Насколько сильно раскачиваются плакучие и вьющиеся лозы.
+
+option.MCWIND_NETHER_FIRE_LEAN=Наклон пламени в Незере
+option.MCWIND_NETHER_FIRE_LEAN.comment=Насколько сильно огонь отклоняется по ветру в Незере.
+
+option.MCWIND_NETHER_FIRE_FLICKER=Мерцание пламени в Незере
+option.MCWIND_NETHER_FIRE_FLICKER.comment=Насколько сильно мерцает огонь в Незере
+
 option.MCWIND_FOLIAGE=Трава WindLink
 option.MCWIND_FOLIAGE.comment=Трава и другая растительность будут колыхаться в зависимости от направления и силы ветра, определяемых модом WindLink. §e[*]§r Эта функция работает только при установленном моде WindLink.
 
@@ -3159,7 +3254,7 @@ option.MCWIND_LEAVES=Листва WindLink
 option.MCWIND_LEAVES.comment=Листья будут колыхаться в зависимости от направления и силы ветра, определяемых модом WindLink. §e[*]§r Эта функция работает только при установленном моде WindLink.
 
 option.MCWIND_VINES=Лозы WindLink
-option.MCWIND_VINES.comment=Лозы будут раскачиваться и колыхаться в зависимости от направления и силы ветра, определяемых модом WindLink. §e[*]§r Эта функция работает только при установленном моде WindLink.
+option.MCWIND_VINES.comment=Лозы и лианы будут раскачиваться и колыхаться в зависимости от направления и силы ветра, определяемых модом WindLink. §e[*]§r Эта функция работает только при установленном моде WindLink.
 
 option.MCWIND_FIRE=Огонь WindLink
 option.MCWIND_FIRE.comment=Огонь и зажжённые костры будут наклоняться и мерцать в зависимости от направления и силы ветра, определяемых модом WindLink. §e[*]§r Эта функция работает только при установленном моде WindLink.
@@ -3241,6 +3336,7 @@ option.BLACK_HOLE_LATITUDE=Широта
 option.BLACK_HOLE_LATITUDE.comment=Режим фиксированной позиции: задаёт положение чёрной дыры выше или ниже горизонта в градусах.
 
 option.BLACK_HOLE_LOOPS_PER_DAY=Циклов в день
+option.BLACK_HOLE_LOOPS_PER_DAY.comment=Режим «Медленного блуждания»: скорость движения чёрной дыры, в полных оборотах по небу за реальные сутки.
 
 option.BLACK_HOLE_LATITUDE_BIAS=Смещение по широте
 option.BLACK_HOLE_LATITUDE_BIAS.comment=Изменяет смещение широты чёрной дыры, повышая вероятность того, что со временем она будет появляться выше или ниже на небосводе. По умолчанию смещение положительное, то есть чёрная дыра чаще появляется над горизонтом.

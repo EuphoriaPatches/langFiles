@@ -1752,11 +1752,8 @@ value.SEASON_TRANSITION_START.9=계절의 90%
 
 option.SEASON_COLOR_DESATURATION=Color Desaturation (색상 채도 감소)
 
-option.SNOW_CONDITION=Snow Condition (강설 조건)
-option.SNOW_CONDITION.comment=눈이 내리는 조건을 결정합니다.
-value.SNOW_CONDITION.0=눈 바이옴 + 우천시
-value.SNOW_CONDITION.1=눈 바이옴
-value.SNOW_CONDITION.2=모든 곳
+value.SNOWY_BIOME_WINTER.0=끄기
+value.SNOWY_BIOME_WINTER.2=Always (항상)
 
 option.SNOW_NOISE_INTENSITY=Noise Intensity (노이즈 세기)
 option.SNOW_NOISE_INTENSITY.comment=눈 노이즈의 강도를 설정합니다.

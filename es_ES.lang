@@ -999,6 +999,8 @@ suffix.SEASON_LENGTH=\ días de Minecraft
 
 value.SEASON_TRANSITION_START.0=Inmediatamente
 
+value.SNOWY_BIOME_WINTER.0=Apagada
+
 option.ATLAS_ROTATION.comment=:).
 
 option.RETRO_LOOK=Aspecto Retro
