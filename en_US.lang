@@ -2295,11 +2295,11 @@ value.SEASON_TRANSITION_START.9=90% of the Season
 option.SEASON_COLOR_DESATURATION=Color Desaturation
 option.SEASON_COLOR_DESATURATION.comment=Desaturates the colors of the environment during winter and autumn from the seasons settings.
 
-option.SNOW_CONDITION=Snow Condition
-option.SNOW_CONDITION.comment=Determines the condition(s) for the snow to appear.
-value.SNOW_CONDITION.0=Snow Biome & Raining
-value.SNOW_CONDITION.1=Snow Biome
-value.SNOW_CONDITION.2=Everywhere
+option.SNOWY_BIOME_WINTER=Procedural Snowy Biomes
+option.SNOWY_BIOME_WINTER.comment=Gives snowy biomes the winter look. The options in Seasons > Winter Settings apply to it too.
+value.SNOWY_BIOME_WINTER.0=Off
+value.SNOWY_BIOME_WINTER.1=When Raining
+value.SNOWY_BIOME_WINTER.2=Always
 
 option.SNOW_NOISE_INTENSITY=Noise Intensity
 option.SNOW_NOISE_INTENSITY.comment=Change how strong the snow noise is.
