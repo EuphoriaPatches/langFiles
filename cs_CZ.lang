@@ -1485,6 +1485,7 @@ option.SMOOTH_WORLD_ANIMATIONS=Hladké animace světa
 option.SMOOTH_WORLD_ANIMATIONS.comment=Zapíná hladké animace pro mraky, hvězdy a všechno ostatní při přeskočení času pomocí příkazů.
 
 option.AURORA_COLOR_PRESET=Předvolba barev záře
+option.AURORA_COLOR_PRESET.comment=Vyber si barvy polární záře: vlastní barvy, některou z předvoleb nebo barvy, které se mění denně, měsíčně nebo hladce během noci.
 value.AURORA_COLOR_PRESET.-1=§o§lMěnící se - Hladká denní
 value.AURORA_COLOR_PRESET.0=Vlastní
 value.AURORA_COLOR_PRESET.1=§o§lMěnící se - Denně
@@ -2294,7 +2295,10 @@ value.SEASON_TRANSITION_START.9=90% období
 option.SEASON_COLOR_DESATURATION=Vyblednutí barev
 option.SEASON_COLOR_DESATURATION.comment=Barvy prostředí budou více vybledlé během zimy a podzimu z nastavení ročních období.
 
+option.SNOWY_BIOME_WINTER=Procedurální sněžné biomy
+option.SNOWY_BIOME_WINTER.comment=Dává sněžným biomům zimní vzhled. Na toto se vztahují také možnosti v nabídce Roční období > Nastavení Zimy.
 value.SNOWY_BIOME_WINTER.0=Vyp
+value.SNOWY_BIOME_WINTER.1=Při dešti
 value.SNOWY_BIOME_WINTER.2=Vždy
 
 option.SNOW_NOISE_INTENSITY=Intenzita šumu
@@ -2349,6 +2353,7 @@ option.INTENSE_DEEP_DARK=Intenzivní Temná hlubina
 option.INTENSE_DEEP_DARK.comment=Biom Temná hlubina bude více intenzivní. §e[*]§r Hráč musí mít aplikovaný efekt Temnota.
 
 option.END_AMBIENT_INFLUENCE=Vliv barev prostředí
+option.END_AMBIENT_INFLUENCE.comment=Při hodnotě 0.00 je použita výchozí barva prostředí, při 1.00 tvoje vlastní barva.
 option.END_AMBIENT_R_NEW=Barva prostředí - Červená
 option.END_AMBIENT_G_NEW=Barva prostředí - Zelená
 option.END_AMBIENT_B_NEW=Barva prostředí - Modrá
@@ -3021,6 +3026,7 @@ option.COLORED_LIGHT_FOG_CAVE_I.comment=Mění intenzitu mlhy barevného světla
 value.COLORED_LIGHT_FOG_CAVE_I.0=Výchozí
 
 option.BLOOD_MOON=Krvavý Měsíc
+option.BLOOD_MOON.comment=Každý nastavený počet Minecraftových nocí se objeví Krvavý Měsíc. Pokud není nastaveno na Každou noc, nikdy se neobjeví první noc nebo při Novu.
 value.BLOOD_MOON.0=VYP
 value.BLOOD_MOON.1=Každou noc
 suffix.BLOOD_MOON=\ Minecraftové/ých noci/í
@@ -3149,6 +3155,101 @@ option.DH_BLENDING.comment=Dělá hladký přechod mezi Distant Horizons chunky 
 option.MCWIND_USER=Povolit WindLink
 option.MCWIND_USER.comment=Hlavní přepínač pro podporu modu WindLink. Umožňuje shaderu, aby reagoval na směr a sílu větru poskytovaného modem WindLink. §e[*]§r Toto nastavení pouze funguje, pokud je nainstalován mod WindLink https://modrinth.com/project/windlink. §e[*]§r Vypnutím tohoto se budou používat vestavěné efekty vlnění od balíčku shaderů.
 
+screen.MCWIND_TUNING=Ladění WindLink
+screen.MCWIND_TUNING.comment=Jemná kontrola nad tím, jak WindLink hýbá s věcmi.
+screen.MCWIND_NETHER_TUNING=Ladění WindLink Netheru
+screen.MCWIND_NETHER_TUNING.comment=Ladí zeleň, liány a oheň v Netheru odděleně od Overworld nastavení.
+
+option.MCWIND_GRASS_AMP=Vlnění trávy
+option.MCWIND_GRASS_AMP.comment=Jak daleko se ve větru ohýbá tráva.
+
+option.MCWIND_GRASS_IDLE=Volný pohyb trávy
+option.MCWIND_GRASS_IDLE.comment=Jak moc se tráva hýbe ve vzduchu bez větru.
+
+option.MCWIND_GRASS_TALL=Ohyb vysoké trávy
+option.MCWIND_GRASS_TALL.comment=Dodatečný ohyb na vysoké trávě.
+
+option.MCWIND_GRASS_REBOUND=Pružnost trávy
+option.MCWIND_GRASS_REBOUND.comment=Jak daleko se stéblo ohne zpátky za rovnou pozici, když přestane vítr.
+
+option.MCWIND_FIELD_WAVE=Vlny pole
+option.MCWIND_FIELD_WAVE.comment=Síla vln, které se pohybují přes pole trávy.
+
+option.MCWIND_WAKE=Síla brázd
+option.MCWIND_WAKE.comment=Jak moc je tráva odtlačena hráčem, stvořeními a výbuchy.
+
+option.MCWIND_CANOPY_WAKE=Síla brázd zdola
+option.MCWIND_CANOPY_WAKE.comment=Jak silně jsou listy tlačeny, když pod nimi projde brázda.
+
+option.MCWIND_LEAF_AMP=Vlnění listů
+option.MCWIND_LEAF_AMP.comment=Jak daleko se listy vlní ve větru.
+
+option.MCWIND_LEAF_GUST=Reakce listů na závan
+option.MCWIND_LEAF_GUST.comment=Jak silně listy reagují na závan.
+
+option.MCWIND_LEAF_IDLE=Volný pohyb listů
+option.MCWIND_LEAF_IDLE.comment=Jak moc se listy hýbou ve vzduchu bez větru.
+
+option.MCWIND_TREE_LAG=Šíření časování stromů
+option.MCWIND_TREE_LAG.comment=Kolik sekund může jeden strom následovat druhý.
+
+option.MCWIND_TREE_GIVE=Šíření sklonu stromů
+option.MCWIND_TREE_GIVE.comment=Jak moc se stromy liší v tom, jak daleko se sklánějí.
+
+option.MCWIND_FROND_BEND=Ohyb vějířovitých listů
+option.MCWIND_FROND_BEND.comment=Jak daleko se ohýbají vějířovité listy.
+
+option.MCWIND_STALK_BEND=Ohyb stonků
+option.MCWIND_STALK_BEND.comment=Jak daleko se ohýbá cukrová třtina a bambus.
+
+option.MCWIND_VINE_STIFF=Tuhost lián
+option.MCWIND_VINE_STIFF.comment=Při vyšších hodnotách se budou liány méně hýbat.
+
+option.MCWIND_VINE_SWING=Houpání lián
+option.MCWIND_VINE_SWING.comment=Jak daleko se houpou liány.
+
+option.MCWIND_PENDANT_SWAY=Houpání luceren
+option.MCWIND_PENDANT_SWAY.comment=Jak daleko se houpou lucerny a řetězy.
+
+option.MCWIND_PENDANT_STIFF=Tuhost luceren
+option.MCWIND_PENDANT_STIFF.comment=Při vyšších hodnotách se budou lucerny a řetězy méně hýbat.
+
+option.MCWIND_FIRE_LEAN=Ohyb ohně
+option.MCWIND_FIRE_LEAN.comment=Jak daleko se oheň ohýbá s větrem.
+
+option.MCWIND_FIRE_FLICKER=Blikání ohně
+option.MCWIND_FIRE_FLICKER.comment=Jak moc bliká oheň.
+
+option.MCWIND_RAIN_LEAN=Ohyb deště
+option.MCWIND_RAIN_LEAN.comment=Jak daleko se déšť ohýbá s větrem.
+
+option.MCWIND_CAVE_CALM=Klidnost v jeskyních
+option.MCWIND_CAVE_CALM.comment=Jak klidný je vítr v jeskyních. Při hodnotě 1 se zeleň v podzemí nebude hýbat.
+
+option.MCWIND_NETHER_ROOT_AMP=Houpání Netherových kořínků
+option.MCWIND_NETHER_ROOT_AMP.comment=Jak daleko se kořínky a výhonky ohýbají v Netheru.
+
+option.MCWIND_NETHER_ROOT_IDLE=Volný pohyb Netherových kořínků
+option.MCWIND_NETHER_ROOT_IDLE.comment=Jak moc se kořínky a výhonky pohybují v Netherovém vzduchu bez větru.
+
+option.MCWIND_NETHER_WAKE=Síla brázd Netheru
+option.MCWIND_NETHER_WAKE.comment=Jak moc jsou kořínky a výhonky odtlačeny hráčem, stvořeními a výbuchy v Netheru.
+
+option.MCWIND_NETHER_VINE_SWAY=Ohyb Netherových lián
+option.MCWIND_NETHER_VINE_SWAY.comment=Jak daleko se ohýbají karmínové a přízračné liány.
+
+option.MCWIND_NETHER_VINE_STIFF=Tuhost Netherových lián
+option.MCWIND_NETHER_VINE_STIFF.comment=Při vyšších hodnotách se budou karmínové a přízračné liány méně hýbat.
+
+option.MCWIND_NETHER_VINE_SWING=Houpání Netherových lián
+option.MCWIND_NETHER_VINE_SWING.comment=Jak daleko se houpou karmínové a přízračné liány.
+
+option.MCWIND_NETHER_FIRE_LEAN=Ohyb ohně v Netheru
+option.MCWIND_NETHER_FIRE_LEAN.comment=Jak daleko se oheň ohýbá s Netherovým vzduchem.
+
+option.MCWIND_NETHER_FIRE_FLICKER=Blikání ohně v Netheru
+option.MCWIND_NETHER_FIRE_FLICKER.comment=Jak moc oheň bliká v Netheru.
+
 option.MCWIND_FOLIAGE=Tráva WindLink
 option.MCWIND_FOLIAGE.comment=Tráva a jiná zeleň se bude vlnit podle směru a síly větru poskytovaného modem WindLink. §e[*]§r Toto nastavení pouze funguje, pokud je nainstalován mod WindLink.
 
@@ -3238,6 +3339,7 @@ option.BLACK_HOLE_LATITUDE=Zeměpisná šířka
 option.BLACK_HOLE_LATITUDE.comment=Režim Pevná poloha: nastaví polohu černé díry nad nebo pod horizontem, ve stupních
 
 option.BLACK_HOLE_LOOPS_PER_DAY=Smyčky za den
+option.BLACK_HOLE_LOOPS_PER_DAY.comment=Při režimu Pomalu se pohybující: jak rychle se černá díra pohybuje v úplných smyčkách kolem oblohy za reálný den.
 
 option.BLACK_HOLE_LATITUDE_BIAS=Náklon zeměpisné šířky
 option.BLACK_HOLE_LATITUDE_BIAS.comment=Mění náklon zeměpisné šířky černé díry, což způsobí, že se s časem bude pravděpodobněji objevovat výše nebo níže na obloze. Ve výchozím nastavení má kladný náklon, aby se častěji objevovala nad horizontem.

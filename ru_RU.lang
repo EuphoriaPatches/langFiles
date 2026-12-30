@@ -2284,7 +2284,7 @@ value.SEASON_LENGTH.1=1 игровой день
 suffix.SEASON_LENGTH=\ игровых дней
 
 option.SEASON_TRANSITION_START=Начало перехода
-option.SEASON_TRANSITION_START.comment=Переход к следующему времени года начнётся после прохождения указанного процента текущего сезона.
+option.SEASON_TRANSITION_START.comment=Переход к следующему времени года начнётся после прохождения указанного процента текущего.
 value.SEASON_TRANSITION_START.0=Сразу
 value.SEASON_TRANSITION_START.1=Половина времени года
 value.SEASON_TRANSITION_START.2=66% времени года
@@ -2295,7 +2295,10 @@ value.SEASON_TRANSITION_START.9=90% времени года
 option.SEASON_COLOR_DESATURATION=Обесцвечивание
 option.SEASON_COLOR_DESATURATION.comment=Снижает насыщенность цветов окружающей среды зимой и осенью в зависимости от времени года.
 
+option.SNOWY_BIOME_WINTER=Процедурные снежные биомы
+option.SNOWY_BIOME_WINTER.comment=Придает снежным биомам зимний вид. Здесь применимы настройки из раздела «Времена года» —> «Настройки зимы».
 value.SNOWY_BIOME_WINTER.0=Нет
+value.SNOWY_BIOME_WINTER.1=При дожде
 value.SNOWY_BIOME_WINTER.2=Всегда
 
 option.SNOW_NOISE_INTENSITY=Интенсивность шума
@@ -2313,7 +2316,7 @@ option.MELTING_RADIUS.comment=Радиус, в котором снег тает 
 option.SNOW_TRANSPARENCY=Прозрачность снега
 option.SNOW_TRANSPARENCY.comment=Настройка прозрачности снега.
 
-option.SSS_SEASON_SNOW=ПпР сезонного снега
+option.SSS_SEASON_SNOW=ПпР временного снега
 option.SSS_SEASON_SNOW.comment=Добавляет подповерхностное рассеивание к снегу из времён года.
 
 option.WINTER_GREEN_AMOUNT=Количество зелени зимой
