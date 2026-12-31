@@ -2335,6 +2335,12 @@ option.LEAVES_ON_GROUND.comment=Leaves will be on the ground in autumn.
 option.EXTRA_FLOOR_LEAVES_IN_FORESTS=Extra Floor Leaves In Forests
 option.EXTRA_FLOOR_LEAVES_IN_FORESTS.comment=More leaves will be on the ground in forests.
 
+option.FLOOR_LEAVES_SIZE=Floor Leaf Resolution
+option.FLOOR_LEAVES_SIZE.comment=Pixels per block of the leaves on the ground. Higher values make smaller leaves.
+
+option.FLOOR_LEAVES_AMOUNT=Floor Leaf Amount
+option.FLOOR_LEAVES_AMOUNT.comment=How many layers of leaves lie on the ground. Higher values cover more of it, at a small performance cost.
+
 option.AUTUMN_STRENGTH=Autumn Strength
 option.AUTUMN_STRENGTH.comment=Change the color overwrite in autumn.
 
