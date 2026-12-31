@@ -2295,7 +2295,10 @@ value.SEASON_TRANSITION_START.9=季節の90%
 option.SEASON_COLOR_DESATURATION=彩度低下
 option.SEASON_COLOR_DESATURATION.comment=季節設定による冬と秋の期間中に環境の色の彩度を下げます。.
 
+option.SNOWY_BIOME_WINTER=自動生成の雪バイオーム
+option.SNOWY_BIOME_WINTER.comment=雪バイオームを冬の外観にします。. 季節 > 冬の設定の各設定も適用されます。.
 value.SNOWY_BIOME_WINTER.0=OFF
+value.SNOWY_BIOME_WINTER.1=雨天時
 value.SNOWY_BIOME_WINTER.2=常時
 
 option.SNOW_NOISE_INTENSITY=ノイズの強度
