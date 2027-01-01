@@ -2335,6 +2335,12 @@ option.LEAVES_ON_GROUND.comment=Na podzim budou na zemi listy.
 option.EXTRA_FLOOR_LEAVES_IN_FORESTS=Listy navíc na zemi v lesích
 option.EXTRA_FLOOR_LEAVES_IN_FORESTS.comment=V lesích bude více listů na zemi.
 
+option.FLOOR_LEAVES_SIZE=Rozlišení listů na zemi
+option.FLOOR_LEAVES_SIZE.comment=Pixely na blok listů na zemi. Při vyšších hodnotách budou listy menší.
+
+option.FLOOR_LEAVES_AMOUNT=Množství listů na zemi
+option.FLOOR_LEAVES_AMOUNT.comment=Kolik je vrstev listů na zemi. Při vyšších hodnotách je zem více pokrytá, za malé ceny výkonu.
+
 option.AUTUMN_STRENGTH=Síla podzimu
 option.AUTUMN_STRENGTH.comment=Změň přepsání barvy na podzim.
 
@@ -3074,7 +3080,7 @@ option.PHOTONICS_RESTIR_SPATIAL_REUSE_SAMPLES.comment=Kolik vzorků používá R
 option.PHOTONICS_RESTIR_SPATIAL_REUSE_RADIUS=Poloměr prostorového znovupoužití ReSTIR
 
 option.PHOTONICS_RESTIR_ACCUMULATION_FRAMES=Snímky akumulace ReSTIR
-option.PHOTONICS_RESTIR_ACCUMULATION_FRAMES.comment=Maximální počet snímků, které ReSTIR používá pro akumulaci. Nižší hodnoty způsobí, že osvětlení bude více reaktivní, za cenu více šumu. \n\nŽádný dopad na výkon
+option.PHOTONICS_RESTIR_ACCUMULATION_FRAMES.comment=Maximální počet snímků, které ReSTIR používá pro akumulaci. Nižší hodnoty způsobí, že osvětlení bude více reaktivní, za ceny více šumu. \n\nŽádný dopad na výkon
 
 option.PHOTONICS_RESTIR_DENOISER_PASSES=Množství potlačení šumu
 option.PHOTONICS_RESTIR_DENOISER_PASSES.comment=Množství potlačení šumu, které používá ReSTIR\n\n§cVYSOKÝ DOPAD NA VÝKON

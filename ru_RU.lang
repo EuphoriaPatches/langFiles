@@ -964,8 +964,8 @@ option.ENTITY_GN_AND_CT.comment=Разрешает появление генер
 option.GENERATED_NORMAL_MULT=Сила генерируемых нормалей
 option.GENERATED_NORMAL_MULT.comment=Регулирует интенсивность автоматически создаваемого рельефа на поверхностях.
 
-option.GENERATED_NORMAL_RES=Разрешение генерируемых нормалей
-option.GENERATED_NORMAL_RES.comment=Настраивает разрешение и размер автоматически создаваемых неровностей на поверхностях. §e[*]§r Обратите внимание, что разрешение ГН также зависит от собственного разрешения каждой текстуры, что означает, что пакеты ресурсов или моды могут изменить разрешение ГН на разных блоках.
+option.GENERATED_NORMAL_RES=Детализация генерируемых нормалей
+option.GENERATED_NORMAL_RES.comment=Настраивает детализация и размер автоматически создаваемых неровностей на поверхностях. §e[*]§r Обратите внимание, что детализация ГН также зависит от собственного разрешения каждой текстуры, что означает, что пакеты ресурсов или моды могут изменить детализацию ГН на разных блоках.
 
 option.GENERATED_NORMAL_ENTITY_MULT=Нормали на существах
 option.GENERATED_NORMAL_ENTITY_MULT.comment=Регулирует интенсивность автоматически создаваемого рельефа на моделях существ.
@@ -1122,9 +1122,9 @@ value.SPECIAL_PORTAL_EFFECT.1=Портал Энда
 value.SPECIAL_PORTAL_EFFECT.2=Портал Незера
 value.SPECIAL_PORTAL_EFFECT.3=Все
 
-option.REFLECTION_RES=§eРазрешение отражений§r
-option.REFLECTION_RES.comment=Изменяет разрешение PBR-отражений на блоках (и отражения в мировом пространстве, если они включены) для повышения производительности. §c[-]§r В некоторых ситуациях отражения с 'полным' разрешением могут повлиять на производительность гораздо сильнее, чем ожидается. §e[*]§r Эта функция не работает в Optifine.
-value.REFLECTION_RES.1.0=§4§l§n§oПолное
+option.REFLECTION_RES=§eДетализация отражений§r
+option.REFLECTION_RES.comment=Изменяет детализацию PBR-отражений на блоках (и отражения в мировом пространстве, если они включены) для повышения производительности. §c[-]§r В некоторых ситуациях отражения с 'полной' детализацией могут повлиять на производительность гораздо сильнее, чем ожидается. §e[*]§r Эта функция не работает в Optifine.
+value.REFLECTION_RES.1.0=§4§l§n§oПолная
 value.REFLECTION_RES.0.5=§aНаполовину
 
 option.WORLD_OUTLINE=§eКонтур мира§r
@@ -1850,7 +1850,7 @@ option.END_NEBULA=Туманность Энда
 option.END_NEBULA.comment=Добавляет на небо Энда процедурно генерируемую туманность, похожую на ночные туманности в стиле галактик. Также позволяет регулировать ее интенсивность. §c[-]§r Может повлиять на производительность.
 value.END_NEBULA.0=Нет
 
-option.END_NEBULA_RESOLUTION=Разрешение туманности
+option.END_NEBULA_RESOLUTION=Детализация туманности
 option.END_NEBULA_RESOLUTION.comment=Определяет, на сколько ячеек разбивается туманность, что придает ей пиксельный вид. При более низком разрешении будут заметны искажения, поскольку невозможно идеально разбить сферу на квадраты.
 value.END_NEBULA_RESOLUTION.0=Плавное
 
@@ -1974,8 +1974,8 @@ option.RANDOM_BLOCKLIGHT.comment=Случайно изменяет цвет бл
 option.RANDOM_BLOCKLIGHT_SIZE=Размер цветовых зон
 option.RANDOM_BLOCKLIGHT_SIZE.comment=Регулирует размер цветовых пятен случайного освещения.
 
-option.COATED_TEXTURE_RES=Разрешение текстур с шумом
-option.COATED_TEXTURE_RES.comment=Качество текстур с эффектом пыли. §e[*]§r Требуется Integrated PBR+ и «Покрывающие текстуры».
+option.COATED_TEXTURE_RES=Детализация покрывающих текстур
+option.COATED_TEXTURE_RES.comment=Качество текстур с эффектом шумового покрытия. §e[*]§r Требуется Integrated PBR+ и включенные «Покрывающие текстуры».
 
 option.DIRECTIONAL_LIGHTMAP_NORMALS=Нормали карты овсещения
 option.DIRECTIONAL_LIGHTMAP_NORMALS.comment=Связывает нормали с блочным светом. §e[*]§r Требуется встроенный PBR+ и «Генерируемые нормали».
@@ -2306,8 +2306,8 @@ option.SNOW_NOISE_INTENSITY.comment=Сила эффекта шума на сне
 
 option.SNOW_NOISE_REMOVE_INTENSITY=Интенсивность удаления снега
 
-option.SNOW_SIZE=Разрешение снега
-option.SNOW_SIZE.comment=Изменяет размер или разрешение снежного шума.
+option.SNOW_SIZE=Детализация снега
+option.SNOW_SIZE.comment=Изменяет размер или детализацию снежного шума.
 value.SNOW_SIZE.0=Авто
 
 option.MELTING_RADIUS=Радиус таяния
@@ -2335,11 +2335,17 @@ option.LEAVES_ON_GROUND.comment=Осенью на земле появляютс�
 option.EXTRA_FLOOR_LEAVES_IN_FORESTS=Дополнительные листья в лесах
 option.EXTRA_FLOOR_LEAVES_IN_FORESTS.comment=Увеличивает количество листьев на земле в лесах.
 
+option.FLOOR_LEAVES_SIZE=Детализация опавшей листвы
+option.FLOOR_LEAVES_SIZE.comment=Количество пикселей на блок для листвы на земле. Более высокие значения делают листья мельче.
+
+option.FLOOR_LEAVES_AMOUNT=Количество опавшей листвы
+option.FLOOR_LEAVES_AMOUNT.comment=Сколько слоёв листвы лежит на земле. Более высокие значения покрывают большую площадь, но немного снижают производительность.
+
 option.AUTUMN_STRENGTH=Интенсивность осени
 option.AUTUMN_STRENGTH.comment=Сила изменения цветов в осенний период.
 
 option.FLOWER_DENSITY=Плотность цветов
-option.FLOWER_SIZE=Разрешение цветов
+option.FLOWER_SIZE=Детализация цветов
 option.FLOWER_AMOUNT=Количество цветов
 value.FLOWER_AMOUNT.0=Нет
 option.SPRING_GREEN_INTENSITY=Интенсивность весенней зелени
@@ -2878,7 +2884,7 @@ option.ROUGHNESS_INTENSITY=Интенсивность шероховатости
 option.ROUGHNESS_INTENSITY.comment=Шероховатость материалов для большего или меньшего блеска.
 
 option.BLURRED_REFLECTIONS_I=Размытые отражения
-option.BLURRED_REFLECTIONS_I.comment=Изменяет интенсивность размытых отражений на материалах. §e[*]§r При использовании низких значений настоятельно рекомендуется использовать 'ПОЛНОЕ' разрешение отражений.
+option.BLURRED_REFLECTIONS_I.comment=Изменяет интенсивность размытых отражений на материалах. §e[*]§r При использовании низких значений настоятельно рекомендуется использовать 'ПОЛНУЮ' детализацию отражений.
 value.BLURRED_REFLECTIONS_I.0=Нет
 value.BLURRED_REFLECTIONS_I.10=По умолчанию
 
@@ -3280,7 +3286,7 @@ value.MCWIND_NETHER_FOG.1=Да
 option.MCWIND_NETHER_FOG.comment=Управляет штормом и дымкой Незера через ветровое поле WindLink, а не по фиксированной прокрутке. §e[*]§r Эта функция работает только при установленном моде WindLink.
 
 option.PIXELATED_SHADOWS_MODE=Режим пиксельных теней
-option.PIXELATED_SHADOWS_MODE.comment=Изменяет способ отображения пиксельных теней. По умолчанию используется автоматическое разрешение, которое лучше всего подходит для большинства случаев, а ручное разрешение следует использовать только, если используемые наборы ресурсов имеют несоответствующее разрешение текстур. §e[*]§r Для работы этой опции необходимо включить пиксельные тени.
+option.PIXELATED_SHADOWS_MODE.comment=Изменяет способ отображения пиксельных теней. По умолчанию используется автоматический, который лучше всего подходит в большинстве случаев, а ручное значение следует использовать только, если используемые наборы ресурсов имеют несоответствующее разрешение текстур. §e[*]§r Для работы этой опции необходимо включить пиксельные тени.
 value.PIXELATED_SHADOWS_MODE.0=Автоматически
 value.PIXELATED_SHADOWS_MODE.8=Ручной 8×
 value.PIXELATED_SHADOWS_MODE.16=Ручной 16×
