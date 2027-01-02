@@ -2335,6 +2335,12 @@ option.LEAVES_ON_GROUND.comment=秋の間、地面に葉が表れます。.
 option.EXTRA_FLOOR_LEAVES_IN_FORESTS=森に追加の地面の葉
 option.EXTRA_FLOOR_LEAVES_IN_FORESTS.comment=森により多くの葉が表れます。.
 
+option.FLOOR_LEAVES_SIZE=地面の葉の解像度
+option.FLOOR_LEAVES_SIZE.comment=地面の葉のブロックあたりのピクセル数です。. 高い値では葉が小さくなります。.
+
+option.FLOOR_LEAVES_AMOUNT=地面の葉の量
+option.FLOOR_LEAVES_AMOUNT.comment=地面に何層の葉が積み重なるかです。. 高い値ではカバー率が高くなり、パフォーマンスに小さな影響を与えます。.
+
 option.AUTUMN_STRENGTH=秋の強度
 option.AUTUMN_STRENGTH.comment=秋における色の上書きを変更します。.
 
@@ -3146,8 +3152,6 @@ option.CUSTOM_SKY_MOD_SUPPORT.comment=CaelumやAstrocraftなどのカスタム�
 option.SAVE_SKYBOX_DATA_OVERRIDE=スカイボックスのデータを保存
 option.SAVE_SKYBOX_DATA_OVERRIDE.comment=シェーダーがカスタムスカイボックスをバッファーに保存するのを許可します。. これはスカイボックスModがインストールされている場合に自動で発生しますが、いくつかのModでは問題が発生するため、この設定でこの動作を無効にすることができます。.
 
-option.DISTANT_HORIZONS_SSAO=エッジシャドウ (SSAO)
-option.DISTANT_HORIZONS_SSAO.comment=Distant HorizonsのチャンクでSSAO (Screen Space Ambient Occlusion) を有効にします。. §e[*]§r Distant Horizonsがインストールされている場合にのみ動作します。. §e[*]§r パフォーマンス設定で「エッジシャドウ (SSAO) の品質」がOFF以外に設定されている必要があります。.
 
 option.DH_BLENDING=Distant Horizonsフェード
 option.DH_BLENDING.comment=通常チャンクとDistant Horizonsチャンクの間を滑らかにブレンドさせます。. §e[*]§r Distant Horizonsがインストールされている場合にのみ動作します。.

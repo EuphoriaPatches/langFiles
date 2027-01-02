@@ -683,6 +683,13 @@ option.PIXELATED_AO.comment=Minecraft 기본 앰비언트 오클루전을 픽셀
 
 option.PIXEL_SCALE=픽셀화 비율
 option.PIXEL_SCALE.comment=텍스처 해상도를 기준으로 스케일링이 적용됩니다.
+value.PIXEL_SCALE.-2=0.25배
+value.PIXEL_SCALE.-1=0.5배
+value.PIXEL_SCALE.1=1배
+value.PIXEL_SCALE.2=2배
+value.PIXEL_SCALE.3=4배
+value.PIXEL_SCALE.4=8배
+value.PIXEL_SCALE.5=16배
 
 option.BLOOM_ENABLED=§e블룸§r
 option.BLOOM_ENABLED.comment=밝은 물체와 습도에 의해 생기는 흐릿한 글로우 효과를 활성화합니다. §c[-]§r 이 효과는 성능에 영향을 줄 수 있습니다.
@@ -2440,9 +2447,6 @@ value.CUSTOM_SKY_SUPPORT_SLIDER.0=켜기
 
 option.CUSTOM_SKY_MOD_SUPPORT=하늘관련 모드 지원
 option.CUSTOM_SKY_MOD_SUPPORT.comment=Caelum이나 Astrocraft 같은 사용자 지정 하늘 모드를 지원합니다. 다만 일부 기능이 정상적으로 작동하지 않을 수 있으며, 많은 모드와의 호환성 테스트는 이루어지지 않았습니다.
-
-option.DISTANT_HORIZONS_SSAO=Edge Shadow (SSAO) (가장자리 그림자 (SSAO))
-option.DISTANT_HORIZONS_SSAO.comment=Distant Horizons 청크에서 SSAO(스크린 공간 앰비언트 오클루전)를 활성화합니다. §e[]§r 이 옵션은 Distant Horizons가 설치되어 있을 때만 작동합니다. §e[]§r 성능 설정에서 Edge Shadow(SSAO) 품질이 끄기 가 아니어야 합니다.
 
 option.DH_BLENDING=Distant Horizons 청크 섞임
 option.DH_BLENDING.comment=Distant Horizons 청크와 일반 청크 사이의 전환을 부드럽게 혼합합니다. §e[*]§r 이 옵션은 Distant Horizons가 설치되어 있을 때만 작동합니다.
