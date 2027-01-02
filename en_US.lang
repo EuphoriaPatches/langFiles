@@ -3152,8 +3152,6 @@ option.CUSTOM_SKY_MOD_SUPPORT.comment=Adds support for custom sky mods such as C
 option.SAVE_SKYBOX_DATA_OVERRIDE=Save Skybox Data
 option.SAVE_SKYBOX_DATA_OVERRIDE.comment=Allows the shaderpack to save the custom skybox to a buffer, this happens automatically when a skybox mod is installed but can occasionally cause issues with certain mods that change the skybox as well, thus this option allows you to disable it.
 
-option.DISTANT_HORIZONS_SSAO=Edge Shadow (SSAO)
-option.DISTANT_HORIZONS_SSAO.comment=Enables SSAO (Screen Space Ambient Occlusion) in Distant Horizons Chunks. §e[*]§r This option only works if Distant Horizons is installed. §e[*]§r Requires Edge Shadow (SSAO) Quality to be set to not be set to OFF in the Performance Settings.
 
 option.DH_BLENDING=Distant Horizons Blending
 option.DH_BLENDING.comment=Smoothly blends the transition between Distant Horizons chunks and normal chunks. §e[*]§r This option only works if Distant Horizons is installed.
